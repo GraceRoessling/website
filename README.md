@@ -48,6 +48,10 @@ The layouts follow Hugo's [template structure](https://gohugo.io/templates/types
 Put downloadable files and images in `static/`; Hugo copies them into the
 generated site. For example, `static/files/cv.pdf` becomes `/files/cv.pdf`.
 
+Downloaded fonts, CSS examples, desktop font names, and bundled license notes
+are documented in [fonts/README.md](fonts/README.md). IM FELL English is ready
+to use through the shared font stylesheet.
+
 ## Build
 
 ```sh

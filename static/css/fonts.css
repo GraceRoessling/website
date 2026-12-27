@@ -1,0 +1,24 @@
+/* Self-hosted fonts; the accompanying OFL license is in fonts/im-fell-english/. */
+@font-face {
+  font-family: "IM FELL English";
+  src: url("../fonts/im-fell-english/IMFeENrm29P.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IM FELL English";
+  src: url("../fonts/im-fell-english/IMFeENit29P.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IM FELL English SC";
+  src: url("../fonts/im-fell-english/IMFeENsc29P.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
