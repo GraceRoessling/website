@@ -16,5 +16,8 @@ Images are grouped by subject. Original filenames are preserved, and matching SV
 | `flowers/palettes/` | Colors sampled from floral artwork, including the Blumenstück palette used for the ex libris designs |
 | `flora-fauna/references/` | Tapestry references featuring plants and animals |
 | `flora-fauna/palettes/` | Related color palettes |
+| `patterns/references/` | Copies of source artwork across the picture library |
+| `patterns/cropped-patterns/` | One self-contained SVG motif crop sheet per source; see `patterns/README.md` for the index |
+| `patterns/non-background-crops/` | Matching SVG sheets with isolated motifs, transparent backgrounds, and a separate labels layer |
 
 The warm textured ex libris SVG contains an embedded image. The dark textured SVG uses editable vector shapes and filters.

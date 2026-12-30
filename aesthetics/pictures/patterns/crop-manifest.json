@@ -1,0 +1,5024 @@
+{
+  "schema_version": 1,
+  "coordinate_system": "Source pixels: box=[left,top,right,bottom], right/bottom exclusive.",
+  "method": "Direct rectangular crops with original backgrounds; one self-contained SVG per source.",
+  "excluded_derived_assets": [
+    "ex-libris/templates/",
+    "ex-libris/color-studies/",
+    "ex-libris/textured/",
+    "**/palettes/",
+    "flowers/crops/",
+    "flowers/patterns/chintz-pattern-cropped.png",
+    "antique-drawings/tree-of-knowledge/antique_drawing.svg",
+    "antique-drawings/tree-of-knowledge/antique_drawing_v1.jpg",
+    "antique-drawings/tree-of-knowledge/antique_drawing_v1.png"
+  ],
+  "sources": [
+    {
+      "source": "aesthetics/pictures/ex-libris/references/atin-cymochles-1600.jpg",
+      "reference": "atin-cymochles-1600.jpg",
+      "id": "atin-cymochles-1600",
+      "size": [
+        1294,
+        1600
+      ],
+      "crops": [
+        {
+          "label": "Left floral border column",
+          "box": [
+            10,
+            24,
+            167,
+            1571
+          ]
+        },
+        {
+          "label": "Right floral border column",
+          "box": [
+            1062,
+            24,
+            1281,
+            1571
+          ]
+        },
+        {
+          "label": "Upper trailing flower border",
+          "box": [
+            168,
+            14,
+            1065,
+            170
+          ]
+        },
+        {
+          "label": "Scalloped frame band column",
+          "box": [
+            167,
+            174,
+            241,
+            1333
+          ]
+        },
+        {
+          "label": "Scalloped frame band top",
+          "box": [
+            179,
+            162,
+            1048,
+            235
+          ]
+        },
+        {
+          "label": "Left upper open flower",
+          "box": [
+            19,
+            34,
+            168,
+            189
+          ]
+        },
+        {
+          "label": "Left middle rose",
+          "box": [
+            8,
+            384,
+            159,
+            515
+          ]
+        },
+        {
+          "label": "Right upper open flower",
+          "box": [
+            1068,
+            64,
+            1263,
+            170
+          ]
+        },
+        {
+          "label": "Lower left border blossom",
+          "box": [
+            32,
+            1395,
+            197,
+            1550
+          ]
+        },
+        {
+          "label": "Upper interior vines and leaves",
+          "box": [
+            729,
+            238,
+            991,
+            432
+          ]
+        },
+        {
+          "label": "Interior vine beside drapery",
+          "box": [
+            897,
+            432,
+            994,
+            618
+          ]
+        },
+        {
+          "label": "Interior engraved rock and ground",
+          "box": [
+            243,
+            1133,
+            445,
+            1306
+          ]
+        },
+        {
+          "label": "Interior lower right flowers",
+          "box": [
+            801,
+            1160,
+            985,
+            1296
+          ]
+        },
+        {
+          "label": "Interior bottom curling leaves",
+          "box": [
+            569,
+            1195,
+            784,
+            1306
+          ]
+        },
+        {
+          "label": "Scroll and rolled ends",
+          "box": [
+            225,
+            1344,
+            1012,
+            1571
+          ]
+        },
+        {
+          "label": "Interior upper left vinework",
+          "box": [
+            243,
+            240,
+            399,
+            413
+          ]
+        },
+        {
+          "label": "Interior trailing garland at left",
+          "box": [
+            241,
+            576,
+            367,
+            816
+          ]
+        }
+      ],
+      "text_crops": [
+        {
+          "label": "Scroll verse",
+          "box": [
+            324,
+            1360,
+            923,
+            1533
+          ],
+          "png": "atin-cymochles-1600--01-scroll-verse.png"
+        },
+        {
+          "label": "Illustrator monogram",
+          "box": [
+            927,
+            1261,
+            981,
+            1310
+          ],
+          "png": "atin-cymochles-1600--02-illustrator-monogram.png"
+        }
+      ],
+      "sha256": "a8fc525b7b59db9945092ce6e90d831aab6dd9170b4edb5df3189b94273110c8",
+      "svg": "cropped-patterns/atin-cymochles-1600.svg"
+    },
+    {
+      "source": "aesthetics/pictures/ex-libris/references/fights-cymochles-1600.jpg",
+      "reference": "fights-cymochles-1600.jpg",
+      "id": "fights-cymochles-1600",
+      "size": [
+        1295,
+        1600
+      ],
+      "crops": [
+        {
+          "label": "Left acanthus border column",
+          "box": [
+            6,
+            16,
+            150,
+            1574
+          ]
+        },
+        {
+          "label": "Right acanthus border column",
+          "box": [
+            1083,
+            16,
+            1283,
+            1574
+          ]
+        },
+        {
+          "label": "Upper acanthus border",
+          "box": [
+            145,
+            6,
+            1084,
+            150
+          ]
+        },
+        {
+          "label": "Left lower acanthus fan",
+          "box": [
+            8,
+            1131,
+            152,
+            1573
+          ]
+        },
+        {
+          "label": "Right lower acanthus fan",
+          "box": [
+            1092,
+            1122,
+            1277,
+            1573
+          ]
+        },
+        {
+          "label": "Pointed frame band column",
+          "box": [
+            154,
+            154,
+            214,
+            1341
+          ]
+        },
+        {
+          "label": "Frame band top contour",
+          "box": [
+            162,
+            146,
+            1081,
+            214
+          ]
+        },
+        {
+          "label": "Boat prow and sail",
+          "box": [
+            578,
+            218,
+            930,
+            613
+          ]
+        },
+        {
+          "label": "Left helmet ornament",
+          "box": [
+            334,
+            229,
+            483,
+            424
+          ]
+        },
+        {
+          "label": "Heraldic shield",
+          "box": [
+            743,
+            384,
+            980,
+            707
+          ]
+        },
+        {
+          "label": "Foreground botanical ground",
+          "box": [
+            237,
+            1086,
+            502,
+            1315
+          ]
+        },
+        {
+          "label": "Foreground flowers below gown",
+          "box": [
+            588,
+            1248,
+            822,
+            1315
+          ]
+        },
+        {
+          "label": "Bottom scroll",
+          "box": [
+            224,
+            1352,
+            1046,
+            1576
+          ]
+        }
+      ],
+      "text_crops": [
+        {
+          "label": "Scroll verse",
+          "box": [
+            321,
+            1376,
+            971,
+            1530
+          ],
+          "png": "fights-cymochles-1600--01-scroll-verse.png"
+        },
+        {
+          "label": "Illustrator monogram",
+          "box": [
+            236,
+            1266,
+            285,
+            1318
+          ],
+          "png": "fights-cymochles-1600--02-illustrator-monogram.png"
+        }
+      ],
+      "sha256": "04d9480d39108e1adbf066b1a2c3b697a0eaa88ca36b3c01a19c03737d48c4b4",
+      "svg": "cropped-patterns/fights-cymochles-1600.svg"
+    },
+    {
+      "source": "aesthetics/pictures/ex-libris/references/guileful-great-enchaunter-1600.jpg",
+      "reference": "guileful-great-enchaunter-1600.jpg",
+      "id": "guileful-great-enchaunter-1600",
+      "size": [
+        1311,
+        1600
+      ],
+      "crops": [
+        {
+          "label": "Left oak vine column",
+          "box": [
+            16,
+            30,
+            170,
+            1390
+          ]
+        },
+        {
+          "label": "Right oak vine column",
+          "box": [
+            1036,
+            26,
+            1226,
+            1386
+          ]
+        },
+        {
+          "label": "Staff and spiral ribbon column",
+          "box": [
+            1219,
+            26,
+            1297,
+            1574
+          ]
+        },
+        {
+          "label": "Top heraldic ornament",
+          "box": [
+            218,
+            16,
+            1062,
+            179
+          ]
+        },
+        {
+          "label": "Upper left oak curl",
+          "box": [
+            20,
+            38,
+            190,
+            278
+          ]
+        },
+        {
+          "label": "Right oak curl",
+          "box": [
+            1058,
+            669,
+            1207,
+            934
+          ]
+        },
+        {
+          "label": "Bottom ribbon and cross",
+          "box": [
+            981,
+            1397,
+            1206,
+            1579
+          ]
+        },
+        {
+          "label": "Interior leafy canopy",
+          "box": [
+            231,
+            238,
+            579,
+            550
+          ]
+        },
+        {
+          "label": "Interior tree trunk and leaves",
+          "box": [
+            246,
+            480,
+            417,
+            850
+          ]
+        },
+        {
+          "label": "Interior grass and flowers left",
+          "box": [
+            232,
+            1050,
+            387,
+            1283
+          ]
+        },
+        {
+          "label": "Interior flowering meadow right",
+          "box": [
+            768,
+            1062,
+            978,
+            1293
+          ]
+        },
+        {
+          "label": "Interior leafy branch right",
+          "box": [
+            868,
+            442,
+            981,
+            613
+          ]
+        },
+        {
+          "label": "Sword and decorated hilt",
+          "box": [
+            732,
+            717,
+            949,
+            1045
+          ]
+        },
+        {
+          "label": "Bottom scroll",
+          "box": [
+            267,
+            1350,
+            945,
+            1578
+          ]
+        }
+      ],
+      "text_crops": [
+        {
+          "label": "Scroll verse",
+          "box": [
+            340,
+            1378,
+            872,
+            1528
+          ],
+          "png": "guileful-great-enchaunter-1600--01-scroll-verse.png"
+        },
+        {
+          "label": "Ribbon lettering",
+          "box": [
+            88,
+            1376,
+            211,
+            1483
+          ],
+          "png": "guileful-great-enchaunter-1600--02-ribbon-lettering.png"
+        },
+        {
+          "label": "Illustrator monogram",
+          "box": [
+            235,
+            1267,
+            281,
+            1315
+          ],
+          "png": "guileful-great-enchaunter-1600--03-illustrator-monogram.png"
+        }
+      ],
+      "sha256": "b9808ee80d0c6528345e4f65049f5aa09a7e75a63fd2aa2b7fc72e99a2f16c62",
+      "svg": "cropped-patterns/guileful-great-enchaunter-1600.svg"
+    },
+    {
+      "source": "aesthetics/pictures/ex-libris/references/ex-libris-peacock-1600.jpg",
+      "reference": "ex-libris-peacock-1600.jpg",
+      "id": "ex-libris-peacock-1600",
+      "size": [
+        1207,
+        1600
+      ],
+      "crops": [
+        {
+          "label": "Left vine column with lettering",
+          "box": [
+            74,
+            78,
+            322,
+            1526
+          ]
+        },
+        {
+          "label": "Right vine border column",
+          "box": [
+            1043,
+            72,
+            1131,
+            1533
+          ]
+        },
+        {
+          "label": "Top curling vine border",
+          "box": [
+            75,
+            75,
+            1040,
+            379
+          ]
+        },
+        {
+          "label": "Bottom curling vine border",
+          "box": [
+            77,
+            1451,
+            1126,
+            1530
+          ]
+        },
+        {
+          "label": "Left upper vine spiral",
+          "box": [
+            78,
+            99,
+            322,
+            371
+          ]
+        },
+        {
+          "label": "Left lower vine spiral",
+          "box": [
+            77,
+            1086,
+            314,
+            1304
+          ]
+        },
+        {
+          "label": "Right floral vine detail",
+          "box": [
+            1045,
+            560,
+            1130,
+            874
+          ]
+        },
+        {
+          "label": "Interior tall narrow tree",
+          "box": [
+            451,
+            394,
+            669,
+            947
+          ]
+        },
+        {
+          "label": "Interior rounded tree",
+          "box": [
+            337,
+            582,
+            501,
+            965
+          ]
+        },
+        {
+          "label": "Interior distant tree group",
+          "box": [
+            828,
+            490,
+            1027,
+            664
+          ]
+        },
+        {
+          "label": "Peacock head and breast",
+          "box": [
+            343,
+            819,
+            424,
+            1010
+          ]
+        },
+        {
+          "label": "Peacock tail feather pattern",
+          "box": [
+            460,
+            1011,
+            664,
+            1280
+          ]
+        },
+        {
+          "label": "Gown floral embroidery",
+          "box": [
+            764,
+            886,
+            961,
+            1290
+          ]
+        },
+        {
+          "label": "Foreground flower cluster",
+          "box": [
+            340,
+            1224,
+            549,
+            1442
+          ]
+        }
+      ],
+      "text_crops": [
+        {
+          "label": "EX initial box",
+          "box": [
+            132,
+            440,
+            267,
+            579
+          ],
+          "png": "ex-libris-peacock-1600--01-ex-initial-box.png"
+        },
+        {
+          "label": "LIBRIS lettering box",
+          "box": [
+            132,
+            1306,
+            268,
+            1438
+          ],
+          "png": "ex-libris-peacock-1600--02-libris-lettering-box.png"
+        }
+      ],
+      "sha256": "658ec31f51f069033a73a62d593ecd640a09f40df6f7ebad253107ac1b69770a",
+      "svg": "cropped-patterns/ex-libris-peacock-1600.svg"
+    },
+    {
+      "source": "aesthetics/pictures/ex-libris/references/william_morris_king_florus.png",
+      "reference": "william_morris_king_florus.png",
+      "id": "william-morris-king-florus",
+      "size": [
+        598,
+        968
+      ],
+      "crops": [
+        {
+          "label": "Left grapevine border column",
+          "box": [
+            60,
+            96,
+            201,
+            728
+          ]
+        },
+        {
+          "label": "Right grapevine border column",
+          "box": [
+            499,
+            98,
+            541,
+            727
+          ]
+        },
+        {
+          "label": "Top grapevine border",
+          "box": [
+            61,
+            95,
+            541,
+            159
+          ]
+        },
+        {
+          "label": "Bottom grapevine border",
+          "box": [
+            61,
+            554,
+            540,
+            727
+          ]
+        },
+        {
+          "label": "Upper grape cluster",
+          "box": [
+            62,
+            161,
+            161,
+            253
+          ]
+        },
+        {
+          "label": "Central grape leaves",
+          "box": [
+            69,
+            316,
+            186,
+            441
+          ]
+        },
+        {
+          "label": "Lower grape cluster",
+          "box": [
+            65,
+            589,
+            172,
+            710
+          ]
+        },
+        {
+          "label": "Bottom curling grapevine",
+          "box": [
+            241,
+            561,
+            415,
+            726
+          ]
+        },
+        {
+          "label": "Title panel with flourishes",
+          "box": [
+            205,
+            161,
+            494,
+            548
+          ]
+        }
+      ],
+      "text_crops": [
+        {
+          "label": "Decorated title lettering",
+          "box": [
+            208,
+            164,
+            493,
+            550
+          ],
+          "png": "william-morris-king-florus--01-decorated-title-lettering.png"
+        },
+        {
+          "label": "Printed caption",
+          "box": [
+            142,
+            736,
+            492,
+            756
+          ],
+          "png": "william-morris-king-florus--02-printed-caption.png"
+        }
+      ],
+      "sha256": "18d4b464e2ce7a0f3a2264bae855f48f3f2d0c7ff736a252298f52ec76e5b7bf",
+      "svg": "cropped-patterns/william-morris-king-florus.svg"
+    },
+    {
+      "source": "aesthetics/pictures/ex-libris/references/william_morris_land_of_living_men.png",
+      "reference": "william_morris_land_of_living_men.png",
+      "id": "william-morris-land-of-living-men",
+      "size": [
+        598,
+        968
+      ],
+      "crops": [
+        {
+          "label": "Left scrolling foliage column",
+          "box": [
+            56,
+            86,
+            170,
+            730
+          ]
+        },
+        {
+          "label": "Right scrolling foliage column",
+          "box": [
+            489,
+            87,
+            539,
+            731
+          ]
+        },
+        {
+          "label": "Top foliage border",
+          "box": [
+            57,
+            86,
+            539,
+            146
+          ]
+        },
+        {
+          "label": "Bottom foliage border",
+          "box": [
+            57,
+            603,
+            539,
+            730
+          ]
+        },
+        {
+          "label": "Upper acanthus curl",
+          "box": [
+            60,
+            96,
+            168,
+            230
+          ]
+        },
+        {
+          "label": "Central acanthus curl",
+          "box": [
+            60,
+            261,
+            167,
+            408
+          ]
+        },
+        {
+          "label": "Lower acanthus curl",
+          "box": [
+            61,
+            454,
+            167,
+            596
+          ]
+        },
+        {
+          "label": "Bottom left floral scroll",
+          "box": [
+            62,
+            610,
+            286,
+            725
+          ]
+        },
+        {
+          "label": "Bottom right floral scroll",
+          "box": [
+            316,
+            610,
+            536,
+            725
+          ]
+        },
+        {
+          "label": "Title floral ground and lettering",
+          "box": [
+            174,
+            150,
+            484,
+            596
+          ]
+        },
+        {
+          "label": "Decorated initial",
+          "box": [
+            236,
+            316,
+            309,
+            392
+          ]
+        }
+      ],
+      "text_crops": [
+        {
+          "label": "Decorated title text",
+          "box": [
+            175,
+            150,
+            484,
+            596
+          ],
+          "png": "william-morris-land-of-living-men--01-decorated-title-text.png"
+        },
+        {
+          "label": "Printed caption",
+          "box": [
+            75,
+            744,
+            525,
+            780
+          ],
+          "png": "william-morris-land-of-living-men--02-printed-caption.png"
+        }
+      ],
+      "sha256": "c857cecfde1a22a8233c430621b85b4e27059b4109e3c2567fb3a1649c9a3c22",
+      "svg": "cropped-patterns/william-morris-land-of-living-men.svg"
+    },
+    {
+      "source": "aesthetics/pictures/ex-libris/references/willliam_morris_love_is_enough_vines.png",
+      "reference": "willliam_morris_love_is_enough_vines.png",
+      "id": "willliam-morris-love-is-enough-vines",
+      "size": [
+        660,
+        1019
+      ],
+      "crops": [
+        {
+          "label": "Left leaf border column",
+          "box": [
+            119,
+            149,
+            273,
+            789
+          ]
+        },
+        {
+          "label": "Middle acanthus border column",
+          "box": [
+            285,
+            149,
+            440,
+            789
+          ]
+        },
+        {
+          "label": "Right fruiting vine column",
+          "box": [
+            447,
+            149,
+            601,
+            789
+          ]
+        },
+        {
+          "label": "Upper leaf curl",
+          "box": [
+            121,
+            151,
+            270,
+            318
+          ]
+        },
+        {
+          "label": "Middle acanthus curl",
+          "box": [
+            289,
+            355,
+            436,
+            538
+          ]
+        },
+        {
+          "label": "Right fruit cluster",
+          "box": [
+            451,
+            331,
+            597,
+            520
+          ]
+        }
+      ],
+      "text_crops": [
+        {
+          "label": "Attribution caption",
+          "box": [
+            131,
+            802,
+            579,
+            846
+          ],
+          "png": "willliam-morris-love-is-enough-vines--01-attribution-caption.png"
+        }
+      ],
+      "sha256": "033f9e17224ca8dd4c69e9fda81d223ae862324fb4a87d65c6996ca9bbe116da",
+      "svg": "cropped-patterns/willliam-morris-love-is-enough-vines.svg"
+    },
+    {
+      "source": "aesthetics/pictures/ex-libris/references/william_morris_love_is_enough_more_vines.png",
+      "reference": "william_morris_love_is_enough_more_vines.png",
+      "id": "william-morris-love-is-enough-more-vines",
+      "size": [
+        660,
+        1019
+      ],
+      "crops": [
+        {
+          "label": "Full right vine border column",
+          "box": [
+            515,
+            143,
+            601,
+            762
+          ]
+        },
+        {
+          "label": "Upper vine curl",
+          "box": [
+            518,
+            146,
+            599,
+            305
+          ]
+        },
+        {
+          "label": "Middle vine flower",
+          "box": [
+            518,
+            346,
+            599,
+            508
+          ]
+        },
+        {
+          "label": "Lower vine curl",
+          "box": [
+            518,
+            586,
+            599,
+            758
+          ]
+        }
+      ],
+      "text_crops": [
+        {
+          "label": "Body text and verse",
+          "box": [
+            116,
+            142,
+            510,
+            773
+          ],
+          "png": "william-morris-love-is-enough-more-vines--01-body-text-and-verse.png"
+        },
+        {
+          "label": "Page number",
+          "box": [
+            463,
+            813,
+            513,
+            834
+          ],
+          "png": "william-morris-love-is-enough-more-vines--02-page-number.png"
+        }
+      ],
+      "sha256": "93fe1d85fdbb1b9ef4c19bcc90144dea90f2101c3af59ccccf751d8535b571d7",
+      "svg": "cropped-patterns/william-morris-love-is-enough-more-vines.svg"
+    },
+    {
+      "source": "aesthetics/pictures/ex-libris/references/william_morris_socialism_frame.png",
+      "reference": "william_morris_socialism_frame.png",
+      "id": "william-morris-socialism-frame",
+      "size": [
+        598,
+        968
+      ],
+      "crops": [
+        {
+          "label": "Left ornamental border column",
+          "box": [
+            32,
+            20,
+            212,
+            820
+          ]
+        },
+        {
+          "label": "Right ornamental border column",
+          "box": [
+            388,
+            21,
+            566,
+            820
+          ]
+        },
+        {
+          "label": "Top central curved frame and finial",
+          "box": [
+            208,
+            20,
+            390,
+            233
+          ]
+        },
+        {
+          "label": "Upper left corner vines",
+          "box": [
+            39,
+            28,
+            245,
+            253
+          ]
+        },
+        {
+          "label": "Upper right corner vines",
+          "box": [
+            361,
+            28,
+            560,
+            252
+          ]
+        },
+        {
+          "label": "Lower left corner vines",
+          "box": [
+            34,
+            587,
+            242,
+            816
+          ]
+        },
+        {
+          "label": "Lower right corner vines",
+          "box": [
+            356,
+            586,
+            560,
+            816
+          ]
+        },
+        {
+          "label": "Bottom central curved frame and finial",
+          "box": [
+            210,
+            625,
+            391,
+            815
+          ]
+        },
+        {
+          "label": "Left upper trailing leafy sprig",
+          "box": [
+            38,
+            236,
+            208,
+            379
+          ]
+        },
+        {
+          "label": "Right upper trailing leafy sprig",
+          "box": [
+            394,
+            238,
+            561,
+            376
+          ]
+        },
+        {
+          "label": "Left central vine sprig",
+          "box": [
+            39,
+            383,
+            102,
+            473
+          ]
+        },
+        {
+          "label": "Right central vine sprig",
+          "box": [
+            502,
+            383,
+            558,
+            482
+          ]
+        }
+      ],
+      "text_crops": [
+        {
+          "label": "Upper title block",
+          "box": [
+            93,
+            190,
+            507,
+            358
+          ],
+          "png": "william-morris-socialism-frame--01-upper-title-block.png"
+        },
+        {
+          "label": "Framed SOCIALISM title",
+          "box": [
+            102,
+            365,
+            499,
+            459
+          ],
+          "png": "william-morris-socialism-frame--02-framed-socialism-title.png"
+        },
+        {
+          "label": "Author and publisher block",
+          "box": [
+            71,
+            462,
+            534,
+            605
+          ],
+          "png": "william-morris-socialism-frame--03-author-and-publisher-block.png"
+        },
+        {
+          "label": "Printed caption",
+          "box": [
+            71,
+            831,
+            531,
+            864
+          ],
+          "png": "william-morris-socialism-frame--04-printed-caption.png"
+        }
+      ],
+      "sha256": "9d984b5584ce656081b5ed3fc0e90742779f48e545ff6dcb5f5e17bdf3f840e2",
+      "svg": "cropped-patterns/william-morris-socialism-frame.svg"
+    },
+    {
+      "source": "aesthetics/pictures/antique-drawings/tree-of-knowledge/Vintage Engraved Tree with Ribbons.png",
+      "reference": "Vintage Engraved Tree with Ribbons.png",
+      "id": "vintage-engraved-tree-with-ribbons",
+      "size": [
+        1037,
+        1517
+      ],
+      "crops": [
+        {
+          "label": "Full crown and ribbons",
+          "box": [
+            94,
+            185,
+            944,
+            938
+          ]
+        },
+        {
+          "label": "Upper left ribbon loop",
+          "box": [
+            95,
+            185,
+            446,
+            454
+          ]
+        },
+        {
+          "label": "Upper right ribbon loop",
+          "box": [
+            593,
+            185,
+            943,
+            454
+          ]
+        },
+        {
+          "label": "Middle left ribbon loop",
+          "box": [
+            97,
+            426,
+            408,
+            684
+          ]
+        },
+        {
+          "label": "Middle right ribbon loop",
+          "box": [
+            632,
+            432,
+            943,
+            702
+          ]
+        },
+        {
+          "label": "Lower left ribbon curl",
+          "box": [
+            95,
+            672,
+            345,
+            931
+          ]
+        },
+        {
+          "label": "Lower right ribbon curl",
+          "box": [
+            724,
+            672,
+            938,
+            934
+          ]
+        },
+        {
+          "label": "Central wrapped trunk ribbon",
+          "box": [
+            376,
+            757,
+            662,
+            1013
+          ]
+        },
+        {
+          "label": "Upper leafy twig",
+          "box": [
+            394,
+            156,
+            583,
+            384
+          ]
+        },
+        {
+          "label": "Left leafy branch",
+          "box": [
+            169,
+            394,
+            473,
+            649
+          ]
+        },
+        {
+          "label": "Right leafy branch",
+          "box": [
+            617,
+            519,
+            891,
+            787
+          ]
+        },
+        {
+          "label": "Trunk and root junction",
+          "box": [
+            369,
+            942,
+            661,
+            1217
+          ]
+        },
+        {
+          "label": "Left branching roots",
+          "box": [
+            72,
+            1156,
+            477,
+            1426
+          ]
+        },
+        {
+          "label": "Right branching roots",
+          "box": [
+            559,
+            1154,
+            953,
+            1426
+          ]
+        },
+        {
+          "label": "Left horizon miniature trees",
+          "box": [
+            74,
+            1062,
+            286,
+            1156
+          ]
+        },
+        {
+          "label": "Right horizon miniature trees",
+          "box": [
+            806,
+            1053,
+            952,
+            1161
+          ]
+        }
+      ],
+      "text_crops": [
+        {
+          "label": "Plate number",
+          "box": [
+            935,
+            18,
+            1029,
+            71
+          ],
+          "png": "vintage-engraved-tree-with-ribbons--01-plate-number.png"
+        }
+      ],
+      "sha256": "c8d31c61fdc11e07657c6f6d13eb45417fbda47744196e220bb92183f95002d1",
+      "svg": "cropped-patterns/vintage-engraved-tree-with-ribbons.svg"
+    },
+    {
+      "source": "aesthetics/pictures/antique-drawings/tree-of-knowledge/Antique Tree Engraving with Medallions.png",
+      "reference": "Antique Tree Engraving with Medallions.png",
+      "id": "antique-tree-engraving-with-medallions",
+      "size": [
+        1037,
+        1517
+      ],
+      "crops": [
+        {
+          "label": "Full crown and ribbons",
+          "box": [
+            94,
+            185,
+            944,
+            938
+          ]
+        },
+        {
+          "label": "Upper left ribbon loop",
+          "box": [
+            95,
+            185,
+            446,
+            454
+          ]
+        },
+        {
+          "label": "Upper right ribbon loop",
+          "box": [
+            593,
+            185,
+            943,
+            454
+          ]
+        },
+        {
+          "label": "Middle left ribbon loop",
+          "box": [
+            97,
+            426,
+            408,
+            684
+          ]
+        },
+        {
+          "label": "Middle right ribbon loop",
+          "box": [
+            632,
+            432,
+            943,
+            702
+          ]
+        },
+        {
+          "label": "Lower left ribbon curl",
+          "box": [
+            95,
+            672,
+            345,
+            931
+          ]
+        },
+        {
+          "label": "Lower right ribbon curl",
+          "box": [
+            724,
+            672,
+            938,
+            934
+          ]
+        },
+        {
+          "label": "Central wrapped trunk ribbon",
+          "box": [
+            376,
+            757,
+            662,
+            1013
+          ]
+        },
+        {
+          "label": "Upper leafy twig",
+          "box": [
+            394,
+            156,
+            583,
+            384
+          ]
+        },
+        {
+          "label": "Left leafy branch",
+          "box": [
+            169,
+            394,
+            473,
+            649
+          ]
+        },
+        {
+          "label": "Right leafy branch",
+          "box": [
+            617,
+            519,
+            891,
+            787
+          ]
+        },
+        {
+          "label": "Trunk and root junction",
+          "box": [
+            369,
+            942,
+            661,
+            1217
+          ]
+        },
+        {
+          "label": "Left branching roots",
+          "box": [
+            72,
+            1156,
+            477,
+            1426
+          ]
+        },
+        {
+          "label": "Right branching roots",
+          "box": [
+            559,
+            1154,
+            953,
+            1426
+          ]
+        },
+        {
+          "label": "Left horizon miniature trees",
+          "box": [
+            74,
+            1062,
+            286,
+            1156
+          ]
+        },
+        {
+          "label": "Right horizon miniature trees",
+          "box": [
+            806,
+            1053,
+            952,
+            1161
+          ]
+        },
+        {
+          "label": "Lower circular medallion chain",
+          "box": [
+            96,
+            1135,
+            952,
+            1487
+          ]
+        },
+        {
+          "label": "Individual left medallion",
+          "box": [
+            94,
+            1180,
+            189,
+            1276
+          ]
+        },
+        {
+          "label": "Individual central medallion",
+          "box": [
+            438,
+            1245,
+            523,
+            1341
+          ]
+        }
+      ],
+      "text_crops": [
+        {
+          "label": "Plate number",
+          "box": [
+            935,
+            18,
+            1029,
+            71
+          ],
+          "png": "antique-tree-engraving-with-medallions--01-plate-number.png"
+        }
+      ],
+      "sha256": "69ea0c4e9274cde09a0bd1b6ced1f241e66a28c2ded50ac9bbfaed914bfacd1a",
+      "svg": "cropped-patterns/antique-tree-engraving-with-medallions.svg"
+    },
+    {
+      "source": "aesthetics/pictures/antique-drawings/tree-of-knowledge/spanish_tree_of_knowledge.png",
+      "reference": "spanish_tree_of_knowledge.png",
+      "id": "spanish-tree-of-knowledge",
+      "size": [
+        350,
+        512
+      ],
+      "crops": [
+        {
+          "label": "Full crown and ribbons",
+          "box": [
+            34,
+            59,
+            316,
+            304
+          ]
+        },
+        {
+          "label": "Upper left ribbon loop",
+          "box": [
+            35,
+            60,
+            146,
+            144
+          ]
+        },
+        {
+          "label": "Upper right ribbon loop",
+          "box": [
+            205,
+            65,
+            316,
+            150
+          ]
+        },
+        {
+          "label": "Left middle ribbon loop",
+          "box": [
+            37,
+            143,
+            134,
+            229
+          ]
+        },
+        {
+          "label": "Right middle ribbon loop",
+          "box": [
+            214,
+            147,
+            316,
+            235
+          ]
+        },
+        {
+          "label": "Left lower ribbon curl",
+          "box": [
+            37,
+            220,
+            118,
+            304
+          ]
+        },
+        {
+          "label": "Right lower ribbon curl",
+          "box": [
+            239,
+            225,
+            315,
+            309
+          ]
+        },
+        {
+          "label": "Central trunk ribbon",
+          "box": [
+            124,
+            244,
+            226,
+            319
+          ]
+        },
+        {
+          "label": "Upper leafy twig",
+          "box": [
+            140,
+            55,
+            196,
+            126
+          ]
+        },
+        {
+          "label": "Left foliage detail",
+          "box": [
+            64,
+            125,
+            149,
+            204
+          ]
+        },
+        {
+          "label": "Right foliage detail",
+          "box": [
+            223,
+            178,
+            299,
+            254
+          ]
+        },
+        {
+          "label": "Left standing figure",
+          "box": [
+            45,
+            303,
+            90,
+            382
+          ]
+        },
+        {
+          "label": "Right standing figure",
+          "box": [
+            264,
+            300,
+            313,
+            386
+          ]
+        },
+        {
+          "label": "Root network and circles",
+          "box": [
+            23,
+            377,
+            325,
+            497
+          ]
+        },
+        {
+          "label": "Single root medallion",
+          "box": [
+            28,
+            406,
+            57,
+            437
+          ]
+        }
+      ],
+      "text_crops": [
+        {
+          "label": "Plate number",
+          "box": [
+            316,
+            6,
+            347,
+            24
+          ],
+          "png": "spanish-tree-of-knowledge--01-plate-number.png"
+        }
+      ],
+      "sha256": "0916c00248770ecafc6170064a87647c30e8ef44f5aff6d53c39ae907b3a3c8c",
+      "svg": "cropped-patterns/spanish-tree-of-knowledge.svg"
+    },
+    {
+      "source": "aesthetics/pictures/antique-drawings/tree-of-knowledge/original_tree_of_knowledge.jpg",
+      "reference": "original_tree_of_knowledge.jpg",
+      "id": "original-tree-of-knowledge",
+      "size": [
+        1280,
+        1897
+      ],
+      "crops": [
+        {
+          "label": "Complete branching crown",
+          "box": [
+            83,
+            55,
+            1193,
+            990
+          ]
+        },
+        {
+          "label": "Upper left fruit and leaves",
+          "box": [
+            137,
+            163,
+            332,
+            448
+          ]
+        },
+        {
+          "label": "Upper right fruit and leaves",
+          "box": [
+            969,
+            192,
+            1172,
+            457
+          ]
+        },
+        {
+          "label": "Left middle floral branch",
+          "box": [
+            79,
+            488,
+            323,
+            725
+          ]
+        },
+        {
+          "label": "Right middle floral branch",
+          "box": [
+            987,
+            510,
+            1187,
+            776
+          ]
+        },
+        {
+          "label": "Left lower leafy branch",
+          "box": [
+            81,
+            746,
+            361,
+            992
+          ]
+        },
+        {
+          "label": "Right lower leafy branch",
+          "box": [
+            895,
+            738,
+            1164,
+            1000
+          ]
+        },
+        {
+          "label": "Upper central flower",
+          "box": [
+            492,
+            76,
+            571,
+            216
+          ]
+        },
+        {
+          "label": "Left tiny flower",
+          "box": [
+            269,
+            165,
+            344,
+            271
+          ]
+        },
+        {
+          "label": "Right tiny flower",
+          "box": [
+            940,
+            271,
+            1024,
+            395
+          ]
+        },
+        {
+          "label": "Left robed scholar",
+          "box": [
+            196,
+            996,
+            520,
+            1485
+          ]
+        },
+        {
+          "label": "Right robed scholar",
+          "box": [
+            732,
+            996,
+            992,
+            1485
+          ]
+        },
+        {
+          "label": "Trunk and radiating roots",
+          "box": [
+            456,
+            865,
+            763,
+            1516
+          ]
+        },
+        {
+          "label": "Inscribed root network",
+          "box": [
+            74,
+            1263,
+            1194,
+            1779
+          ]
+        },
+        {
+          "label": "Curled upper center ribbon",
+          "box": [
+            557,
+            176,
+            657,
+            531
+          ]
+        }
+      ],
+      "text_crops": [
+        {
+          "label": "Upper left heading",
+          "box": [
+            67,
+            66,
+            285,
+            167
+          ],
+          "png": "original-tree-of-knowledge--01-upper-left-heading.png"
+        },
+        {
+          "label": "Upper right heading",
+          "box": [
+            977,
+            66,
+            1199,
+            167
+          ],
+          "png": "original-tree-of-knowledge--02-upper-right-heading.png"
+        },
+        {
+          "label": "Inscribed branch ribbons",
+          "box": [
+            79,
+            55,
+            1193,
+            1004
+          ],
+          "png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png"
+        },
+        {
+          "label": "Left name scroll",
+          "box": [
+            68,
+            1258,
+            218,
+            1341
+          ],
+          "png": "original-tree-of-knowledge--04-left-name-scroll.png"
+        },
+        {
+          "label": "Right name scroll",
+          "box": [
+            995,
+            1252,
+            1170,
+            1345
+          ],
+          "png": "original-tree-of-knowledge--05-right-name-scroll.png"
+        },
+        {
+          "label": "Inscribed root labels",
+          "box": [
+            70,
+            1345,
+            1184,
+            1785
+          ],
+          "png": "original-tree-of-knowledge--06-inscribed-root-labels.png"
+        },
+        {
+          "label": "Bottom print mark",
+          "box": [
+            1039,
+            1817,
+            1124,
+            1859
+          ],
+          "png": "original-tree-of-knowledge--07-bottom-print-mark.png"
+        }
+      ],
+      "sha256": "6fc8ad0e8f91a81811a9949c3f7701f75694d918ae346309f75a14f2d9ecba6d",
+      "svg": "cropped-patterns/original-tree-of-knowledge.svg"
+    },
+    {
+      "source": "aesthetics/pictures/flowers/paintings/Joseph_Nigg,_Blumenstück.jpg",
+      "reference": "Joseph_Nigg,_Blumenstück.jpg",
+      "id": "joseph-nigg-blumenst-ck",
+      "size": [
+        1912,
+        2428
+      ],
+      "crops": [
+        {
+          "label": "Upper poppy seed pod and stem",
+          "box": [
+            1099,
+            95,
+            1291,
+            311
+          ]
+        },
+        {
+          "label": "Left green leaf spray",
+          "box": [
+            168,
+            1321,
+            501,
+            1471
+          ]
+        },
+        {
+          "label": "Large curled leaf beside orange bloom",
+          "box": [
+            987,
+            944,
+            1310,
+            1374
+          ]
+        },
+        {
+          "label": "Dark right acanthus leaf",
+          "box": [
+            1512,
+            978,
+            1784,
+            1270
+          ]
+        },
+        {
+          "label": "Lower rose leaves",
+          "box": [
+            417,
+            1996,
+            765,
+            2277
+          ]
+        },
+        {
+          "label": "Vase rim ornament",
+          "box": [
+            641,
+            1741,
+            1088,
+            1935
+          ]
+        },
+        {
+          "label": "Vase body ornament",
+          "box": [
+            168,
+            2098,
+            604,
+            2411
+          ]
+        },
+        {
+          "label": "Low trailing rose foliage",
+          "box": [
+            805,
+            2064,
+            1191,
+            2418
+          ]
+        },
+        {
+          "label": "Upper yellow flower spray",
+          "box": [
+            710,
+            25,
+            1035,
+            390
+          ]
+        },
+        {
+          "label": "Upper red bloom",
+          "box": [
+            625,
+            270,
+            790,
+            410
+          ]
+        },
+        {
+          "label": "Upper left crimson bloom",
+          "box": [
+            480,
+            358,
+            765,
+            645
+          ]
+        },
+        {
+          "label": "Upper pale pink bloom",
+          "box": [
+            796,
+            348,
+            1115,
+            640
+          ]
+        },
+        {
+          "label": "Upper right fringed orange bloom",
+          "box": [
+            1135,
+            205,
+            1640,
+            600
+          ]
+        },
+        {
+          "label": "Upper middle red rose",
+          "box": [
+            681,
+            515,
+            971,
+            793
+          ]
+        },
+        {
+          "label": "Fine yellow flower spray",
+          "box": [
+            566,
+            535,
+            935,
+            721
+          ]
+        },
+        {
+          "label": "Left rear yellow bloom",
+          "box": [
+            209,
+            618,
+            465,
+            807
+          ]
+        },
+        {
+          "label": "Left side yellow bloom",
+          "box": [
+            179,
+            736,
+            354,
+            885
+          ]
+        },
+        {
+          "label": "Large left yellow bloom",
+          "box": [
+            307,
+            713,
+            648,
+            988
+          ]
+        },
+        {
+          "label": "Partly hidden middle red bloom",
+          "box": [
+            603,
+            736,
+            780,
+            909
+          ]
+        },
+        {
+          "label": "Middle red bloom",
+          "box": [
+            650,
+            801,
+            951,
+            1034
+          ]
+        },
+        {
+          "label": "White lilac spray",
+          "box": [
+            698,
+            519,
+            1224,
+            1140
+          ]
+        },
+        {
+          "label": "Purple lilac spray",
+          "box": [
+            1118,
+            671,
+            1558,
+            1144
+          ]
+        },
+        {
+          "label": "Tiny right red flower spray",
+          "box": [
+            1510,
+            817,
+            1900,
+            1033
+          ]
+        },
+        {
+          "label": "Small right brown bloom",
+          "box": [
+            1608,
+            1001,
+            1796,
+            1154
+          ]
+        },
+        {
+          "label": "Right lower tiny red flower spray",
+          "box": [
+            1696,
+            1145,
+            1815,
+            1238
+          ]
+        },
+        {
+          "label": "Left striped pink bloom",
+          "box": [
+            91,
+            977,
+            335,
+            1234
+          ]
+        },
+        {
+          "label": "Lower left yellow bloom",
+          "box": [
+            375,
+            945,
+            635,
+            1175
+          ]
+        },
+        {
+          "label": "Upper white blossom",
+          "box": [
+            425,
+            1144,
+            608,
+            1292
+          ]
+        },
+        {
+          "label": "Left white blossom",
+          "box": [
+            328,
+            1150,
+            486,
+            1287
+          ]
+        },
+        {
+          "label": "Lower white blossom",
+          "box": [
+            300,
+            1240,
+            527,
+            1424
+          ]
+        },
+        {
+          "label": "Large central orange bloom",
+          "box": [
+            501,
+            1008,
+            1016,
+            1465
+          ]
+        },
+        {
+          "label": "Left orange double bloom",
+          "box": [
+            284,
+            1381,
+            533,
+            1569
+          ]
+        },
+        {
+          "label": "Right hanging peach bloom",
+          "box": [
+            1580,
+            1152,
+            1858,
+            1530
+          ]
+        },
+        {
+          "label": "Upper orange cluster blossom",
+          "box": [
+            1116,
+            1154,
+            1247,
+            1290
+          ]
+        },
+        {
+          "label": "Middle orange cluster blossom",
+          "box": [
+            1090,
+            1234,
+            1233,
+            1370
+          ]
+        },
+        {
+          "label": "Rear orange cluster blossom",
+          "box": [
+            1214,
+            1095,
+            1359,
+            1260
+          ]
+        },
+        {
+          "label": "Side orange cluster blossom",
+          "box": [
+            1322,
+            1196,
+            1467,
+            1334
+          ]
+        },
+        {
+          "label": "Upper dark cluster blossom",
+          "box": [
+            1084,
+            1331,
+            1221,
+            1444
+          ]
+        },
+        {
+          "label": "Middle dark cluster blossom",
+          "box": [
+            1183,
+            1301,
+            1293,
+            1435
+          ]
+        },
+        {
+          "label": "Lower dark cluster blossom",
+          "box": [
+            1068,
+            1426,
+            1201,
+            1541
+          ]
+        },
+        {
+          "label": "Right dark cluster blossom",
+          "box": [
+            1172,
+            1410,
+            1314,
+            1531
+          ]
+        },
+        {
+          "label": "Right deep crimson double bloom",
+          "box": [
+            1240,
+            1274,
+            1516,
+            1560
+          ]
+        },
+        {
+          "label": "Upper purple trumpet bloom",
+          "box": [
+            922,
+            1311,
+            1050,
+            1429
+          ]
+        },
+        {
+          "label": "Front purple trumpet bloom",
+          "box": [
+            854,
+            1374,
+            1020,
+            1530
+          ]
+        },
+        {
+          "label": "Upper blue blossom",
+          "box": [
+            523,
+            1379,
+            662,
+            1472
+          ]
+        },
+        {
+          "label": "Middle blue blossom",
+          "box": [
+            524,
+            1445,
+            658,
+            1557
+          ]
+        },
+        {
+          "label": "Left lower blue blossom",
+          "box": [
+            471,
+            1548,
+            582,
+            1643
+          ]
+        },
+        {
+          "label": "Middle lower blue blossom",
+          "box": [
+            563,
+            1535,
+            668,
+            1640
+          ]
+        },
+        {
+          "label": "Right lower blue blossom",
+          "box": [
+            624,
+            1556,
+            728,
+            1651
+          ]
+        },
+        {
+          "label": "Small bottom blue blossom",
+          "box": [
+            553,
+            1628,
+            632,
+            1685
+          ]
+        },
+        {
+          "label": "Lower left mauve flower spray",
+          "box": [
+            123,
+            1533,
+            425,
+            1732
+          ]
+        },
+        {
+          "label": "Lower middle pale yellow bloom",
+          "box": [
+            730,
+            1494,
+            974,
+            1742
+          ]
+        },
+        {
+          "label": "Right red tulip",
+          "box": [
+            1200,
+            1501,
+            1605,
+            1922
+          ]
+        },
+        {
+          "label": "Lower hanging red flower spray",
+          "box": [
+            422,
+            1759,
+            639,
+            1915
+          ]
+        },
+        {
+          "label": "Small cream bloom by vase",
+          "box": [
+            554,
+            1890,
+            723,
+            2008
+          ]
+        },
+        {
+          "label": "Lower left peach rose",
+          "box": [
+            336,
+            1919,
+            563,
+            2131
+          ]
+        },
+        {
+          "label": "Lower middle red rose",
+          "box": [
+            811,
+            1932,
+            1097,
+            2120
+          ]
+        },
+        {
+          "label": "Lower right pale yellow rose",
+          "box": [
+            1282,
+            1865,
+            1519,
+            2059
+          ]
+        },
+        {
+          "label": "Lower red single bloom",
+          "box": [
+            1026,
+            2016,
+            1245,
+            2203
+          ]
+        },
+        {
+          "label": "Lower purple trumpet bloom",
+          "box": [
+            745,
+            2050,
+            870,
+            2171
+          ]
+        },
+        {
+          "label": "Lower white star blossom",
+          "box": [
+            938,
+            2130,
+            1115,
+            2290
+          ]
+        },
+        {
+          "label": "Lower right red rose",
+          "box": [
+            1194,
+            2136,
+            1416,
+            2297
+          ]
+        },
+        {
+          "label": "Lower right rear peach rose",
+          "box": [
+            1396,
+            2180,
+            1624,
+            2339
+          ]
+        },
+        {
+          "label": "Lower right upper white star blossom",
+          "box": [
+            1596,
+            2138,
+            1730,
+            2250
+          ]
+        },
+        {
+          "label": "Lower right bottom white star blossom",
+          "box": [
+            1643,
+            2277,
+            1752,
+            2403
+          ]
+        },
+        {
+          "label": "Bottom left red star blossom",
+          "box": [
+            475,
+            2207,
+            629,
+            2382
+          ]
+        },
+        {
+          "label": "Bottom large pink rose",
+          "box": [
+            645,
+            2155,
+            947,
+            2384
+          ]
+        },
+        {
+          "label": "Bottom middle white star blossom",
+          "box": [
+            866,
+            2279,
+            998,
+            2395
+          ]
+        },
+        {
+          "label": "Bottom yellow rose",
+          "box": [
+            1090,
+            2250,
+            1302,
+            2428
+          ]
+        },
+        {
+          "label": "Bottom right red rose",
+          "box": [
+            1399,
+            2301,
+            1593,
+            2428
+          ]
+        }
+      ],
+      "text_crops": [],
+      "sha256": "55e43d39c67ea8a892b9dcdbf4c8128b589ec4b6119fcab43fe75150b4e72f3b",
+      "svg": "cropped-patterns/joseph-nigg-blumenst-ck.svg"
+    },
+    {
+      "source": "aesthetics/pictures/flowers/paintings/clara_peeters_bouquet.jpg",
+      "reference": "clara_peeters_bouquet.jpg",
+      "id": "clara-peeters-bouquet",
+      "size": [
+        2923,
+        4000
+      ],
+      "crops": [
+        {
+          "label": "Top red single bloom",
+          "box": [
+            832,
+            337,
+            1436,
+            867
+          ]
+        },
+        {
+          "label": "Upper blue cornflower",
+          "box": [
+            587,
+            636,
+            936,
+            948
+          ]
+        },
+        {
+          "label": "Upper purple hanging bell left",
+          "box": [
+            1319,
+            531,
+            1645,
+            853
+          ]
+        },
+        {
+          "label": "Upper purple hanging bell right",
+          "box": [
+            1586,
+            607,
+            1826,
+            889
+          ]
+        },
+        {
+          "label": "Striped upper right tulip",
+          "box": [
+            2062,
+            598,
+            2500,
+            966
+          ]
+        },
+        {
+          "label": "Upper yellow star flower",
+          "box": [
+            231,
+            960,
+            684,
+            1388
+          ]
+        },
+        {
+          "label": "Upper pink rosebud",
+          "box": [
+            1134,
+            931,
+            1415,
+            1213
+          ]
+        },
+        {
+          "label": "Upper pink columbine left",
+          "box": [
+            1643,
+            837,
+            1867,
+            1135
+          ]
+        },
+        {
+          "label": "Upper pink columbine right",
+          "box": [
+            1707,
+            960,
+            1958,
+            1272
+          ]
+        },
+        {
+          "label": "Pink star blossom right",
+          "box": [
+            1814,
+            1189,
+            2102,
+            1451
+          ]
+        },
+        {
+          "label": "Pink star blossom center",
+          "box": [
+            1588,
+            1280,
+            1831,
+            1548
+          ]
+        },
+        {
+          "label": "Pink star blossom lower",
+          "box": [
+            1734,
+            1378,
+            2033,
+            1666
+          ]
+        },
+        {
+          "label": "Upper right blue larkspur top",
+          "box": [
+            2452,
+            906,
+            2658,
+            1122
+          ]
+        },
+        {
+          "label": "Upper right blue larkspur left",
+          "box": [
+            2314,
+            956,
+            2495,
+            1192
+          ]
+        },
+        {
+          "label": "Right blue larkspur middle",
+          "box": [
+            2518,
+            1080,
+            2790,
+            1352
+          ]
+        },
+        {
+          "label": "Right blue larkspur lower",
+          "box": [
+            2250,
+            1215,
+            2509,
+            1461
+          ]
+        },
+        {
+          "label": "Right blue larkspur left lower",
+          "box": [
+            2079,
+            1109,
+            2332,
+            1335
+          ]
+        },
+        {
+          "label": "Left blue grape hyacinth spray",
+          "box": [
+            131,
+            1292,
+            702,
+            1600
+          ]
+        },
+        {
+          "label": "Large upper pink rose",
+          "box": [
+            881,
+            1218,
+            1577,
+            1934
+          ]
+        },
+        {
+          "label": "Central white narcissus",
+          "box": [
+            1283,
+            1361,
+            1883,
+            1935
+          ]
+        },
+        {
+          "label": "Small white star left",
+          "box": [
+            677,
+            1664,
+            887,
+            1860
+          ]
+        },
+        {
+          "label": "Small white star middle",
+          "box": [
+            814,
+            1770,
+            1083,
+            1986
+          ]
+        },
+        {
+          "label": "Small white star upper",
+          "box": [
+            751,
+            1449,
+            1029,
+            1751
+          ]
+        },
+        {
+          "label": "Small white star lower right",
+          "box": [
+            1142,
+            1803,
+            1342,
+            2009
+          ]
+        },
+        {
+          "label": "Left pink rose",
+          "box": [
+            360,
+            1748,
+            865,
+            2332
+          ]
+        },
+        {
+          "label": "Lower central pink rose",
+          "box": [
+            807,
+            1866,
+            1517,
+            2470
+          ]
+        },
+        {
+          "label": "Orange calendula side view",
+          "box": [
+            1849,
+            1759,
+            2121,
+            2037
+          ]
+        },
+        {
+          "label": "Central yellow orange calendula",
+          "box": [
+            1447,
+            1977,
+            1847,
+            2279
+          ]
+        },
+        {
+          "label": "Right red fringed flower",
+          "box": [
+            2067,
+            1417,
+            2484,
+            1759
+          ]
+        },
+        {
+          "label": "Right blue iris",
+          "box": [
+            2134,
+            1537,
+            2727,
+            2035
+          ]
+        },
+        {
+          "label": "Middle pink star bloom",
+          "box": [
+            1646,
+            1813,
+            1897,
+            2035
+          ]
+        },
+        {
+          "label": "Lower pink star bloom",
+          "box": [
+            1768,
+            1971,
+            2003,
+            2217
+          ]
+        },
+        {
+          "label": "Right little pink bud",
+          "box": [
+            2024,
+            1975,
+            2150,
+            2181
+          ]
+        },
+        {
+          "label": "White pink fringed carnation",
+          "box": [
+            1456,
+            2201,
+            1899,
+            2539
+          ]
+        },
+        {
+          "label": "Lower blue cornflower",
+          "box": [
+            1181,
+            2267,
+            1552,
+            2629
+          ]
+        },
+        {
+          "label": "Lowest yellow calendula",
+          "box": [
+            1309,
+            2509,
+            1690,
+            2851
+          ]
+        },
+        {
+          "label": "Small left yellow blossom",
+          "box": [
+            848,
+            2283,
+            1102,
+            2485
+          ]
+        },
+        {
+          "label": "Small right yellow blossom",
+          "box": [
+            2045,
+            2371,
+            2202,
+            2533
+          ]
+        },
+        {
+          "label": "Blue flower at left rose",
+          "box": [
+            599,
+            2043,
+            834,
+            2245
+          ]
+        },
+        {
+          "label": "Blue flower below left rose",
+          "box": [
+            577,
+            2190,
+            764,
+            2362
+          ]
+        },
+        {
+          "label": "Blue blossom beside left stem",
+          "box": [
+            738,
+            2212,
+            922,
+            2364
+          ]
+        },
+        {
+          "label": "Hanging red left tulip",
+          "box": [
+            177,
+            2555,
+            527,
+            2833
+          ]
+        },
+        {
+          "label": "Hanging right pink tulip",
+          "box": [
+            2191,
+            2722,
+            2600,
+            3090
+          ]
+        },
+        {
+          "label": "Tabletop white double bloom",
+          "box": [
+            410,
+            3290,
+            944,
+            3698
+          ]
+        },
+        {
+          "label": "Tabletop pink star blossom",
+          "box": [
+            1771,
+            3464,
+            2166,
+            3812
+          ]
+        },
+        {
+          "label": "Tabletop red single blossom",
+          "box": [
+            2037,
+            3402,
+            2376,
+            3694
+          ]
+        },
+        {
+          "label": "Tabletop small blue flower left",
+          "box": [
+            1011,
+            3492,
+            1187,
+            3644
+          ]
+        },
+        {
+          "label": "Tabletop small blue flower right",
+          "box": [
+            1130,
+            3561,
+            1288,
+            3707
+          ]
+        },
+        {
+          "label": "Tabletop small blue flower below",
+          "box": [
+            1064,
+            3635,
+            1208,
+            3761
+          ]
+        },
+        {
+          "label": "Butterfly at vase left",
+          "box": [
+            898,
+            3024,
+            1210,
+            3408
+          ]
+        },
+        {
+          "label": "Glass vase engraved foot",
+          "box": [
+            1073,
+            2953,
+            1868,
+            3563
+          ]
+        },
+        {
+          "label": "Long arching lower left leaves",
+          "box": [
+            426,
+            2227,
+            1085,
+            2737
+          ]
+        },
+        {
+          "label": "Rose leaf below bouquet",
+          "box": [
+            810,
+            2422,
+            1312,
+            2942
+          ]
+        },
+        {
+          "label": "Upper curved leafy stem",
+          "box": [
+            1734,
+            450,
+            2121,
+            970
+          ]
+        },
+        {
+          "label": "Pink fallen petal left",
+          "box": [
+            1303,
+            3475,
+            1655,
+            3717
+          ]
+        },
+        {
+          "label": "Pink fallen petal right",
+          "box": [
+            1548,
+            3404,
+            1839,
+            3640
+          ]
+        },
+        {
+          "label": "Right red fringed bloom upper",
+          "box": [
+            2251,
+            1400,
+            2475,
+            1668
+          ]
+        },
+        {
+          "label": "Right red fringed bloom lower",
+          "box": [
+            2075,
+            1481,
+            2368,
+            1779
+          ]
+        }
+      ],
+      "text_crops": [],
+      "sha256": "058cae7ad9abdee20937c6dcee7df5aabc32a7547801dde0c8686e4d999906a2",
+      "svg": "cropped-patterns/clara-peeters-bouquet.svg"
+    },
+    {
+      "source": "aesthetics/pictures/flowers/paintings/floral_arrangement_joseph_nigg.jpg",
+      "reference": "floral_arrangement_joseph_nigg.jpg",
+      "id": "floral-arrangement-joseph-nigg",
+      "size": [
+        1643,
+        2500
+      ],
+      "crops": [
+        {
+          "label": "Upper cream blossom left",
+          "box": [
+            213,
+            12,
+            355,
+            166
+          ]
+        },
+        {
+          "label": "Upper cream blossom below",
+          "box": [
+            244,
+            85,
+            405,
+            282
+          ]
+        },
+        {
+          "label": "Upper pale pink blossom right",
+          "box": [
+            1066,
+            0,
+            1211,
+            132
+          ]
+        },
+        {
+          "label": "Upper copper leaf",
+          "box": [
+            645,
+            0,
+            806,
+            140
+          ]
+        },
+        {
+          "label": "Upper left small white bell",
+          "box": [
+            31,
+            81,
+            147,
+            219
+          ]
+        },
+        {
+          "label": "Upper left white hanging blossom",
+          "box": [
+            10,
+            255,
+            116,
+            352
+          ]
+        },
+        {
+          "label": "Upper left blue star blossom",
+          "box": [
+            173,
+            308,
+            297,
+            469
+          ]
+        },
+        {
+          "label": "Upper left striped pink buds",
+          "box": [
+            71,
+            324,
+            208,
+            481
+          ]
+        },
+        {
+          "label": "Upper left pink hanging spray",
+          "box": [
+            319,
+            252,
+            425,
+            423
+          ]
+        },
+        {
+          "label": "Upper center crimson rose",
+          "box": [
+            438,
+            254,
+            696,
+            504
+          ]
+        },
+        {
+          "label": "Upper center white rose",
+          "box": [
+            506,
+            341,
+            745,
+            621
+          ]
+        },
+        {
+          "label": "Blue star above white rose",
+          "box": [
+            685,
+            346,
+            801,
+            482
+          ]
+        },
+        {
+          "label": "Blue star left of white rose",
+          "box": [
+            644,
+            394,
+            800,
+            548
+          ]
+        },
+        {
+          "label": "Blue star to right",
+          "box": [
+            772,
+            409,
+            886,
+            535
+          ]
+        },
+        {
+          "label": "Small purple bloom at top",
+          "box": [
+            713,
+            97,
+            790,
+            221
+          ]
+        },
+        {
+          "label": "Small purple bloom above rose",
+          "box": [
+            577,
+            168,
+            674,
+            304
+          ]
+        },
+        {
+          "label": "Upper right elongated pink bloom",
+          "box": [
+            815,
+            103,
+            1015,
+            289
+          ]
+        },
+        {
+          "label": "Upper right cream star",
+          "box": [
+            979,
+            278,
+            1193,
+            509
+          ]
+        },
+        {
+          "label": "Upper right elongated cream bloom",
+          "box": [
+            935,
+            388,
+            1081,
+            580
+          ]
+        },
+        {
+          "label": "Small yellow flower center upper",
+          "box": [
+            805,
+            488,
+            953,
+            624
+          ]
+        },
+        {
+          "label": "Right large blue violet",
+          "box": [
+            1164,
+            370,
+            1416,
+            643
+          ]
+        },
+        {
+          "label": "Right edge pale yellow blossom",
+          "box": [
+            1443,
+            459,
+            1581,
+            641
+          ]
+        },
+        {
+          "label": "Upper right edge pink bloom",
+          "box": [
+            1540,
+            227,
+            1643,
+            333
+          ]
+        },
+        {
+          "label": "Upper right pale round bloom",
+          "box": [
+            1292,
+            169,
+            1456,
+            298
+          ]
+        },
+        {
+          "label": "Middle left blue star",
+          "box": [
+            358,
+            536,
+            505,
+            650
+          ]
+        },
+        {
+          "label": "Middle left pink spray",
+          "box": [
+            277,
+            461,
+            415,
+            627
+          ]
+        },
+        {
+          "label": "Middle pink flower orange center",
+          "box": [
+            986,
+            550,
+            1157,
+            742
+          ]
+        },
+        {
+          "label": "Middle pink elongated bloom left",
+          "box": [
+            811,
+            655,
+            953,
+            797
+          ]
+        },
+        {
+          "label": "Middle pink elongated bloom center",
+          "box": [
+            941,
+            694,
+            1132,
+            803
+          ]
+        },
+        {
+          "label": "Middle pink elongated bloom right",
+          "box": [
+            1088,
+            667,
+            1196,
+            793
+          ]
+        },
+        {
+          "label": "Middle right white flower cluster",
+          "box": [
+            1246,
+            609,
+            1476,
+            813
+          ]
+        },
+        {
+          "label": "Left edge pink hanging bloom",
+          "box": [
+            0,
+            816,
+            118,
+            934
+          ]
+        },
+        {
+          "label": "Left middle purple star left",
+          "box": [
+            206,
+            796,
+            338,
+            934
+          ]
+        },
+        {
+          "label": "Left middle purple star center",
+          "box": [
+            306,
+            797,
+            440,
+            906
+          ]
+        },
+        {
+          "label": "Left middle purple star right",
+          "box": [
+            382,
+            779,
+            487,
+            869
+          ]
+        },
+        {
+          "label": "Left middle purple lower star",
+          "box": [
+            382,
+            860,
+            495,
+            955
+          ]
+        },
+        {
+          "label": "Central pink star bloom",
+          "box": [
+            664,
+            822,
+            819,
+            998
+          ]
+        },
+        {
+          "label": "Central pink bell spray",
+          "box": [
+            684,
+            971,
+            759,
+            1061
+          ]
+        },
+        {
+          "label": "Central small pink star",
+          "box": [
+            757,
+            1015,
+            890,
+            1115
+          ]
+        },
+        {
+          "label": "Central red hanging bell spray",
+          "box": [
+            821,
+            911,
+            1036,
+            1094
+          ]
+        },
+        {
+          "label": "Middle left cream star",
+          "box": [
+            374,
+            1012,
+            633,
+            1238
+          ]
+        },
+        {
+          "label": "Middle left cream bud spray",
+          "box": [
+            160,
+            1045,
+            372,
+            1193
+          ]
+        },
+        {
+          "label": "Middle left open pink bloom",
+          "box": [
+            215,
+            1125,
+            474,
+            1367
+          ]
+        },
+        {
+          "label": "Large right pink bloom upper",
+          "box": [
+            1263,
+            989,
+            1522,
+            1241
+          ]
+        },
+        {
+          "label": "Large right pink bloom lower",
+          "box": [
+            1359,
+            1093,
+            1643,
+            1374
+          ]
+        },
+        {
+          "label": "Right white sideways flower",
+          "box": [
+            1398,
+            956,
+            1565,
+            1111
+          ]
+        },
+        {
+          "label": "Left small pink bud",
+          "box": [
+            577,
+            1160,
+            681,
+            1307
+          ]
+        },
+        {
+          "label": "Central white star bloom",
+          "box": [
+            945,
+            1285,
+            1130,
+            1480
+          ]
+        },
+        {
+          "label": "Central pink rose",
+          "box": [
+            981,
+            1414,
+            1186,
+            1571
+          ]
+        },
+        {
+          "label": "Central white double rose",
+          "box": [
+            969,
+            1589,
+            1194,
+            1844
+          ]
+        },
+        {
+          "label": "Central pink rose left",
+          "box": [
+            923,
+            1568,
+            1071,
+            1729
+          ]
+        },
+        {
+          "label": "Lower central white rose",
+          "box": [
+            1028,
+            1783,
+            1195,
+            1969
+          ]
+        },
+        {
+          "label": "Lower central blue violet",
+          "box": [
+            1034,
+            1510,
+            1249,
+            1750
+          ]
+        },
+        {
+          "label": "Lower central blue violet left",
+          "box": [
+            847,
+            1793,
+            1031,
+            2033
+          ]
+        },
+        {
+          "label": "Middle violet below center",
+          "box": [
+            720,
+            1359,
+            844,
+            1614
+          ]
+        },
+        {
+          "label": "Left yellow lobed leaf",
+          "box": [
+            333,
+            1548,
+            482,
+            1745
+          ]
+        },
+        {
+          "label": "Left small peach star",
+          "box": [
+            204,
+            1514,
+            301,
+            1593
+          ]
+        },
+        {
+          "label": "Left small peach star right",
+          "box": [
+            296,
+            1539,
+            402,
+            1646
+          ]
+        },
+        {
+          "label": "Left pink star lower",
+          "box": [
+            264,
+            1673,
+            448,
+            1859
+          ]
+        },
+        {
+          "label": "Left pink folded rose",
+          "box": [
+            286,
+            1840,
+            432,
+            1954
+          ]
+        },
+        {
+          "label": "Lower left yellow flower left",
+          "box": [
+            334,
+            1887,
+            537,
+            2113
+          ]
+        },
+        {
+          "label": "Lower left yellow flower right",
+          "box": [
+            473,
+            1934,
+            636,
+            2164
+          ]
+        },
+        {
+          "label": "Lower right white flower",
+          "box": [
+            1144,
+            1855,
+            1273,
+            1978
+          ]
+        },
+        {
+          "label": "Lower right pale pink spray",
+          "box": [
+            1332,
+            1921,
+            1556,
+            2121
+          ]
+        },
+        {
+          "label": "Lower right hanging pink bell",
+          "box": [
+            1434,
+            1960,
+            1643,
+            2228
+          ]
+        },
+        {
+          "label": "Lower left hanging pink bell",
+          "box": [
+            656,
+            2035,
+            857,
+            2225
+          ]
+        },
+        {
+          "label": "Lower left small yellow bell spray",
+          "box": [
+            179,
+            2154,
+            326,
+            2326
+          ]
+        },
+        {
+          "label": "Bottom left pale violet",
+          "box": [
+            160,
+            2338,
+            341,
+            2474
+          ]
+        },
+        {
+          "label": "Bottom left white rose",
+          "box": [
+            267,
+            2230,
+            470,
+            2408
+          ]
+        },
+        {
+          "label": "Bottom center blue flower upper",
+          "box": [
+            735,
+            2204,
+            935,
+            2376
+          ]
+        },
+        {
+          "label": "Bottom center blue flower lower",
+          "box": [
+            788,
+            2346,
+            970,
+            2479
+          ]
+        },
+        {
+          "label": "Bottom right pink star",
+          "box": [
+            1043,
+            2220,
+            1265,
+            2490
+          ]
+        },
+        {
+          "label": "Bottom right pink hanging bell",
+          "box": [
+            1163,
+            2079,
+            1337,
+            2281
+          ]
+        },
+        {
+          "label": "Bottom right dark leaf and twig",
+          "box": [
+            1307,
+            2251,
+            1416,
+            2384
+          ]
+        },
+        {
+          "label": "Right edge pink rose",
+          "box": [
+            1534,
+            1578,
+            1643,
+            1739
+          ]
+        },
+        {
+          "label": "Small center yellow hanging bud",
+          "box": [
+            518,
+            907,
+            604,
+            988
+          ]
+        },
+        {
+          "label": "Left central pale leaf study",
+          "box": [
+            69,
+            957,
+            246,
+            1159
+          ]
+        },
+        {
+          "label": "Lower right copper leaf",
+          "box": [
+            1385,
+            1510,
+            1541,
+            1627
+          ]
+        },
+        {
+          "label": "Upper central serrated leaf",
+          "box": [
+            427,
+            311,
+            574,
+            569
+          ]
+        },
+        {
+          "label": "Central textured leaf cluster",
+          "box": [
+            716,
+            1091,
+            962,
+            1291
+          ]
+        },
+        {
+          "label": "Lower right leaves and hanging bell",
+          "box": [
+            1340,
+            1662,
+            1530,
+            1858
+          ]
+        },
+        {
+          "label": "Bottom left leafy twig",
+          "box": [
+            29,
+            1995,
+            259,
+            2237
+          ]
+        },
+        {
+          "label": "Upper edge cream blossom",
+          "box": [
+            441,
+            0,
+            576,
+            152
+          ]
+        },
+        {
+          "label": "Top small pink star",
+          "box": [
+            771,
+            0,
+            928,
+            168
+          ]
+        },
+        {
+          "label": "Upper right small peach star",
+          "box": [
+            888,
+            289,
+            1021,
+            413
+          ]
+        },
+        {
+          "label": "Center lower orange star",
+          "box": [
+            802,
+            2012,
+            950,
+            2138
+          ]
+        }
+      ],
+      "text_crops": [],
+      "sha256": "8b8ccc95e124f20c0d3eb0a839e6046ffe6c044e875fe34cef71fc3d0f918406",
+      "svg": "cropped-patterns/floral-arrangement-joseph-nigg.svg"
+    },
+    {
+      "source": "aesthetics/pictures/flowers/borders/vintage_floral_border.jpg",
+      "reference": "vintage_floral_border.jpg",
+      "id": "vintage-floral-border",
+      "size": [
+        1534,
+        1920
+      ],
+      "crops": [
+        {
+          "label": "Full left floral border column",
+          "box": [
+            57,
+            56,
+            578,
+            1868
+          ]
+        },
+        {
+          "label": "Top left curling floral corner",
+          "box": [
+            58,
+            54,
+            917,
+            409
+          ]
+        },
+        {
+          "label": "Bottom left curling floral corner",
+          "box": [
+            58,
+            1415,
+            1247,
+            1870
+          ]
+        },
+        {
+          "label": "Large upper red bloom",
+          "box": [
+            115,
+            314,
+            526,
+            698
+          ]
+        },
+        {
+          "label": "Large middle red bloom",
+          "box": [
+            37,
+            555,
+            494,
+            906
+          ]
+        },
+        {
+          "label": "Lower sideways red bloom",
+          "box": [
+            199,
+            1064,
+            641,
+            1392
+          ]
+        },
+        {
+          "label": "Bottom large red bloom",
+          "box": [
+            71,
+            1496,
+            489,
+            1875
+          ]
+        },
+        {
+          "label": "Upper hanging flower bud",
+          "box": [
+            444,
+            173,
+            633,
+            451
+          ]
+        },
+        {
+          "label": "Middle hanging flower bud",
+          "box": [
+            460,
+            559,
+            607,
+            760
+          ]
+        },
+        {
+          "label": "Lower hanging flower bud",
+          "box": [
+            493,
+            1331,
+            688,
+            1586
+          ]
+        },
+        {
+          "label": "Bottom right small bud",
+          "box": [
+            873,
+            1612,
+            1039,
+            1784
+          ]
+        },
+        {
+          "label": "Top trailing green sprig",
+          "box": [
+            578,
+            49,
+            954,
+            339
+          ]
+        },
+        {
+          "label": "Lower curling green stem",
+          "box": [
+            529,
+            1493,
+            899,
+            1861
+          ]
+        }
+      ],
+      "text_crops": [],
+      "sha256": "7753703465b90eade90901921fffa814239b4e5a72067d0b7ece72d45bbebc29",
+      "svg": "cropped-patterns/vintage-floral-border.svg"
+    },
+    {
+      "source": "aesthetics/pictures/flowers/borders/red_flowers_brown_background_v1.png",
+      "reference": "red_flowers_brown_background_v1.png",
+      "id": "red-flowers-brown-background-v1",
+      "size": [
+        1121,
+        1403
+      ],
+      "crops": [
+        {
+          "label": "Full left floral border column",
+          "box": [
+            41,
+            41,
+            423,
+            1365
+          ]
+        },
+        {
+          "label": "Top left curling floral corner",
+          "box": [
+            43,
+            39,
+            670,
+            299
+          ]
+        },
+        {
+          "label": "Bottom left curling floral corner",
+          "box": [
+            43,
+            1034,
+            911,
+            1367
+          ]
+        },
+        {
+          "label": "Large upper red bloom",
+          "box": [
+            84,
+            230,
+            385,
+            510
+          ]
+        },
+        {
+          "label": "Large middle red bloom",
+          "box": [
+            27,
+            406,
+            361,
+            662
+          ]
+        },
+        {
+          "label": "Lower sideways red bloom",
+          "box": [
+            146,
+            777,
+            469,
+            1018
+          ]
+        },
+        {
+          "label": "Bottom large red bloom",
+          "box": [
+            51,
+            1094,
+            358,
+            1370
+          ]
+        },
+        {
+          "label": "Upper hanging flower bud",
+          "box": [
+            324,
+            126,
+            463,
+            330
+          ]
+        },
+        {
+          "label": "Middle hanging flower bud",
+          "box": [
+            336,
+            409,
+            444,
+            555
+          ]
+        },
+        {
+          "label": "Lower hanging flower bud",
+          "box": [
+            360,
+            972,
+            503,
+            1159
+          ]
+        },
+        {
+          "label": "Bottom right small bud",
+          "box": [
+            638,
+            1177,
+            759,
+            1305
+          ]
+        },
+        {
+          "label": "Top trailing green sprig",
+          "box": [
+            422,
+            35,
+            698,
+            248
+          ]
+        },
+        {
+          "label": "Lower curling green stem",
+          "box": [
+            387,
+            1092,
+            656,
+            1359
+          ]
+        }
+      ],
+      "text_crops": [],
+      "sha256": "3509eb4a833ac8616a9952f316f508fd50727b3a707604f38192dc77ce557180",
+      "svg": "cropped-patterns/red-flowers-brown-background-v1.svg"
+    },
+    {
+      "source": "aesthetics/pictures/flora-fauna/references/flora_fauna_tapestry_deer.jpg",
+      "reference": "flora_fauna_tapestry_deer.jpg",
+      "id": "flora-fauna-tapestry-deer",
+      "size": [
+        576,
+        533
+      ],
+      "crops": [
+        {
+          "label": "Central deer",
+          "box": [
+            190,
+            246,
+            399,
+            383
+          ]
+        },
+        {
+          "label": "Upper left squirrel",
+          "box": [
+            36,
+            63,
+            138,
+            195
+          ]
+        },
+        {
+          "label": "Upper right pheasant",
+          "box": [
+            417,
+            54,
+            535,
+            164
+          ]
+        },
+        {
+          "label": "Lower right hare",
+          "box": [
+            458,
+            455,
+            576,
+            533
+          ]
+        },
+        {
+          "label": "Lower left flying bird",
+          "box": [
+            84,
+            435,
+            166,
+            508
+          ]
+        },
+        {
+          "label": "Lower left partial bird",
+          "box": [
+            0,
+            445,
+            81,
+            516
+          ]
+        },
+        {
+          "label": "Left foxglove column",
+          "box": [
+            11,
+            220,
+            88,
+            295
+          ]
+        },
+        {
+          "label": "Lower right foxglove column",
+          "box": [
+            516,
+            406,
+            569,
+            471
+          ]
+        },
+        {
+          "label": "Upper central pink hanging bells",
+          "box": [
+            323,
+            86,
+            391,
+            165
+          ]
+        },
+        {
+          "label": "Central pink hanging bells right",
+          "box": [
+            419,
+            263,
+            476,
+            317
+          ]
+        },
+        {
+          "label": "Right red hanging bell stem",
+          "box": [
+            478,
+            269,
+            537,
+            354
+          ]
+        },
+        {
+          "label": "Upper left pink blossom",
+          "box": [
+            28,
+            64,
+            66,
+            104
+          ]
+        },
+        {
+          "label": "Upper middle pink blossom",
+          "box": [
+            203,
+            100,
+            242,
+            135
+          ]
+        },
+        {
+          "label": "Central pink star flower",
+          "box": [
+            108,
+            280,
+            142,
+            310
+          ]
+        },
+        {
+          "label": "Lower central pink star flower",
+          "box": [
+            196,
+            340,
+            247,
+            372
+          ]
+        },
+        {
+          "label": "Upper central white pink flower",
+          "box": [
+            208,
+            0,
+            251,
+            34
+          ]
+        },
+        {
+          "label": "Upper blue flower",
+          "box": [
+            227,
+            67,
+            281,
+            108
+          ]
+        },
+        {
+          "label": "Right blue flower spray",
+          "box": [
+            509,
+            233,
+            576,
+            281
+          ]
+        },
+        {
+          "label": "Upper left foliage cluster",
+          "box": [
+            2,
+            8,
+            139,
+            65
+          ]
+        },
+        {
+          "label": "Central blue green leaves",
+          "box": [
+            212,
+            142,
+            305,
+            219
+          ]
+        },
+        {
+          "label": "Lower left broad leaves",
+          "box": [
+            22,
+            311,
+            115,
+            401
+          ]
+        },
+        {
+          "label": "Lower middle fern cluster",
+          "box": [
+            206,
+            394,
+            316,
+            487
+          ]
+        },
+        {
+          "label": "Right upper fruiting pear branch",
+          "box": [
+            380,
+            19,
+            414,
+            114
+          ]
+        },
+        {
+          "label": "Central fruit and leaves",
+          "box": [
+            372,
+            189,
+            408,
+            255
+          ]
+        }
+      ],
+      "text_crops": [],
+      "sha256": "942185a16de6406c9aebfd9ec91f4f7234f65b102abe24570e531d363a0ae80c",
+      "svg": "cropped-patterns/flora-fauna-tapestry-deer.svg"
+    },
+    {
+      "source": "aesthetics/pictures/flowers/patterns/chintz-pattern-1600.jpg",
+      "reference": "chintz-pattern-1600.jpg",
+      "id": "chintz-pattern-1600",
+      "size": [
+        1068,
+        1600
+      ],
+      "crops": [
+        {
+          "label": "Left full floral repeat column",
+          "box": [
+            40,
+            38,
+            363,
+            1490
+          ]
+        },
+        {
+          "label": "Right full floral repeat column",
+          "box": [
+            849,
+            38,
+            1035,
+            1490
+          ]
+        },
+        {
+          "label": "Central bouquet and blue ribbon repeat",
+          "box": [
+            342,
+            278,
+            759,
+            1118
+          ]
+        },
+        {
+          "label": "Upper central crimson rose",
+          "box": [
+            503,
+            31,
+            608,
+            137
+          ]
+        },
+        {
+          "label": "Upper central pink rose",
+          "box": [
+            431,
+            66,
+            530,
+            172
+          ]
+        },
+        {
+          "label": "Top yellow flowers cluster",
+          "box": [
+            665,
+            30,
+            866,
+            113
+          ]
+        },
+        {
+          "label": "Upper right red rose",
+          "box": [
+            745,
+            97,
+            833,
+            185
+          ]
+        },
+        {
+          "label": "Upper left red peony",
+          "box": [
+            194,
+            171,
+            342,
+            307
+          ]
+        },
+        {
+          "label": "Upper left open pink flower",
+          "box": [
+            33,
+            223,
+            149,
+            366
+          ]
+        },
+        {
+          "label": "Upper left white rose",
+          "box": [
+            141,
+            258,
+            227,
+            332
+          ]
+        },
+        {
+          "label": "Upper left crimson flower",
+          "box": [
+            200,
+            314,
+            321,
+            446
+          ]
+        },
+        {
+          "label": "Upper left pink rose",
+          "box": [
+            104,
+            338,
+            195,
+            414
+          ]
+        },
+        {
+          "label": "Left middle red rose",
+          "box": [
+            35,
+            404,
+            163,
+            545
+          ]
+        },
+        {
+          "label": "Left middle cream blossom",
+          "box": [
+            107,
+            489,
+            191,
+            573
+          ]
+        },
+        {
+          "label": "Left middle cream blossom below",
+          "box": [
+            169,
+            533,
+            231,
+            597
+          ]
+        },
+        {
+          "label": "Left middle cream blossom above",
+          "box": [
+            117,
+            512,
+            181,
+            579
+          ]
+        },
+        {
+          "label": "Left middle folded pink rose",
+          "box": [
+            128,
+            580,
+            215,
+            633
+          ]
+        },
+        {
+          "label": "Center small cream rose upper",
+          "box": [
+            376,
+            437,
+            462,
+            498
+          ]
+        },
+        {
+          "label": "Center small cream rose below",
+          "box": [
+            346,
+            488,
+            423,
+            556
+          ]
+        },
+        {
+          "label": "Center white pink rose upper",
+          "box": [
+            400,
+            476,
+            484,
+            559
+          ]
+        },
+        {
+          "label": "Center large pink rose upper",
+          "box": [
+            472,
+            421,
+            620,
+            549
+          ]
+        },
+        {
+          "label": "Center large pink rose right",
+          "box": [
+            568,
+            481,
+            708,
+            639
+          ]
+        },
+        {
+          "label": "Center small white pink rose",
+          "box": [
+            545,
+            532,
+            603,
+            612
+          ]
+        },
+        {
+          "label": "Center dark crimson bloom",
+          "box": [
+            405,
+            517,
+            545,
+            648
+          ]
+        },
+        {
+          "label": "Center left yellow calendula",
+          "box": [
+            491,
+            623,
+            572,
+            692
+          ]
+        },
+        {
+          "label": "Center right yellow calendula",
+          "box": [
+            558,
+            653,
+            625,
+            714
+          ]
+        },
+        {
+          "label": "Center crimson bloom left",
+          "box": [
+            402,
+            627,
+            508,
+            752
+          ]
+        },
+        {
+          "label": "Center red pink bloom right",
+          "box": [
+            499,
+            703,
+            616,
+            780
+          ]
+        },
+        {
+          "label": "Center white cream bloom left",
+          "box": [
+            438,
+            722,
+            513,
+            798
+          ]
+        },
+        {
+          "label": "Center white cream bloom below",
+          "box": [
+            493,
+            791,
+            562,
+            865
+          ]
+        },
+        {
+          "label": "Center white cream large bloom",
+          "box": [
+            534,
+            759,
+            640,
+            845
+          ]
+        },
+        {
+          "label": "Center lower red rose left",
+          "box": [
+            348,
+            788,
+            448,
+            868
+          ]
+        },
+        {
+          "label": "Center lower pink rose middle",
+          "box": [
+            401,
+            805,
+            517,
+            880
+          ]
+        },
+        {
+          "label": "Center lower pink rose left",
+          "box": [
+            321,
+            850,
+            422,
+            923
+          ]
+        },
+        {
+          "label": "Center lower red bud",
+          "box": [
+            340,
+            926,
+            393,
+            978
+          ]
+        },
+        {
+          "label": "Center bottom red rose",
+          "box": [
+            446,
+            1001,
+            541,
+            1111
+          ]
+        },
+        {
+          "label": "Center bottom pink rose",
+          "box": [
+            518,
+            987,
+            606,
+            1071
+          ]
+        },
+        {
+          "label": "Right central yellow flower",
+          "box": [
+            673,
+            365,
+            764,
+            476
+          ]
+        },
+        {
+          "label": "Right central yellow flower below",
+          "box": [
+            684,
+            477,
+            736,
+            550
+          ]
+        },
+        {
+          "label": "Right small white rose",
+          "box": [
+            703,
+            675,
+            764,
+            733
+          ]
+        },
+        {
+          "label": "Right small yellow bud",
+          "box": [
+            771,
+            744,
+            818,
+            807
+          ]
+        },
+        {
+          "label": "Right large open pink flower",
+          "box": [
+            633,
+            723,
+            755,
+            840
+          ]
+        },
+        {
+          "label": "Right folded pink rose",
+          "box": [
+            741,
+            797,
+            816,
+            908
+          ]
+        },
+        {
+          "label": "Right red hanging bloom",
+          "box": [
+            652,
+            825,
+            767,
+            940
+          ]
+        },
+        {
+          "label": "Right red peony",
+          "box": [
+            849,
+            670,
+            978,
+            789
+          ]
+        },
+        {
+          "label": "Right dark red hanging bloom",
+          "box": [
+            831,
+            793,
+            956,
+            912
+          ]
+        },
+        {
+          "label": "Right small cream rose",
+          "box": [
+            749,
+            949,
+            831,
+            1013
+          ]
+        },
+        {
+          "label": "Right cream rose below",
+          "box": [
+            784,
+            1001,
+            847,
+            1063
+          ]
+        },
+        {
+          "label": "Right small cream rose above",
+          "box": [
+            794,
+            973,
+            857,
+            1034
+          ]
+        },
+        {
+          "label": "Right folded pink rose lower",
+          "box": [
+            751,
+            1054,
+            834,
+            1115
+          ]
+        },
+        {
+          "label": "Left lower yellow flower",
+          "box": [
+            62,
+            852,
+            149,
+            929
+          ]
+        },
+        {
+          "label": "Central cream poppy and seed pods",
+          "box": [
+            454,
+            244,
+            671,
+            458
+          ]
+        },
+        {
+          "label": "Left pink bud and fern sprig",
+          "box": [
+            315,
+            179,
+            438,
+            400
+          ]
+        },
+        {
+          "label": "Central multicolored daisy spray",
+          "box": [
+            404,
+            306,
+            539,
+            478
+          ]
+        },
+        {
+          "label": "Right blue flower sprig",
+          "box": [
+            604,
+            201,
+            699,
+            305
+          ]
+        },
+        {
+          "label": "Central right fruiting leafy stem",
+          "box": [
+            659,
+            280,
+            819,
+            501
+          ]
+        },
+        {
+          "label": "Blue ribbon and wheat detail",
+          "box": [
+            417,
+            840,
+            665,
+            1035
+          ]
+        },
+        {
+          "label": "Left blue green three leaf sprig",
+          "box": [
+            76,
+            661,
+            223,
+            762
+          ]
+        },
+        {
+          "label": "Right small pink daisy spray",
+          "box": [
+            837,
+            456,
+            957,
+            573
+          ]
+        }
+      ],
+      "text_crops": [
+        {
+          "label": "Bottom title and imprint",
+          "box": [
+            44,
+            1493,
+            1035,
+            1586
+          ],
+          "png": "chintz-pattern-1600--01-bottom-title-and-imprint.png"
+        },
+        {
+          "label": "Plate number",
+          "box": [
+            948,
+            6,
+            1045,
+            42
+          ],
+          "png": "chintz-pattern-1600--02-plate-number.png"
+        }
+      ],
+      "sha256": "9f5ec07971f5002b219d56f8c364ffa2e3f9201d4b61950a0f39207aece11ad4",
+      "svg": "cropped-patterns/chintz-pattern-1600.svg"
+    }
+  ]
+}
