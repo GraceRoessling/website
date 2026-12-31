@@ -8,7 +8,7 @@ Each numbered crop is a named, separately selectable SVG group. The original ras
 
 Flower sheets contain individual visible blooms, buds, and useful foliage details; tiny dense sprays are grouped. Border sheets include each distinct vertical column, corner or horizontal studies, and useful interior motifs. Some rectangular crops naturally include neighboring or overlapping details.
 
-Typography is saved separately in [`fonts/samples/`](../../../../fonts/samples/README.md), with complete source images in `fonts/references/`. Original lettering that intersects an ornamental crop is retained.
+Typography is organized into grouped SVG sheets in [`fonts/samples/`](../../../fonts/samples/README.md), with matching transparent lettering in [`fonts/non-background-samples/`](../../../fonts/non-background-samples/README.md). The 32 original text PNGs are archived in `fonts/samples/original-pngs/`, and complete source images remain in `fonts/references/`. Original lettering that intersects an ornamental crop is retained in the background-retaining motif sheets.
 
 [`crop-manifest.json`](crop-manifest.json) records the original source path, source dimensions and SHA-256, crop labels, original pixel bounds, and text sample filenames. Bounds use `[left, top, right, bottom]`, with right and bottom exclusive. SVG labels correspond to crop order in the manifest.
 

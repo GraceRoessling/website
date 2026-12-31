@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" width="1032" height="227" viewBox="0 0 1032 227">
+  <title>Text samples — spanish_tree_of_knowledge.png</title>
+  <desc>Original text samples grouped by reference. Embedded raster lettering, not retyped or traced. Original backgrounds retained. Curved tree inscriptions are separate named crops.</desc>
+  <rect width="1032" height="227" fill="#faf8f3" />
+  <g id="labels" inkscape:groupmode="layer" inkscape:label="Labels (hide for lettering only)">
+    <text x="24" y="30" font-family="sans-serif" font-size="20" fill="#49433d">spanish_tree_of_knowledge.png</text>
+    <text x="24" y="56" font-family="sans-serif" font-size="12" fill="#49433d">1 samples · backgrounds retained</text>
+    <text x="202.0" y="185" font-family="sans-serif" font-size="11" fill="#49433d">01 · Plate number</text>
+  </g>
+  <g id="samples" inkscape:groupmode="layer" inkscape:label="Original text samples">
+    <g id="sample-01" inkscape:label="01 Plate number">
+      <title>Plate number</title>
+      <desc>Original source crop with background retained.</desc>
+      <image x="202.0" y="90" width="124" height="72" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAASCAIAAAAsUpKwAAADSElEQVR42qVVz08ySRCt6l/TAyICIkLQz0Si0cPuHj3wF+59j+u/REKi2cQYDWbUDxUQG+yhp7v20JG4nnbXd6h0Ot1vaqreq8Y///g9hBBCIKK3t1cppRAihOCcCyFwzuMOEcUzRAQAAICIeZ4rpZRSjDFEVEqVSqU0TTnn9Xp9Z2dHjEaj8AHGIEkSKaX3Ps9z7328nOd5JEVEROScM8YYY0TkvV8sFu/v78aYoiiklFrroihOTk601vh09xd8IE2T8XjcaDQmk8nu7u5kMmm1Wvf3981m8+Li4vj4eDqdeu+r1SoiOucie5Iki8UCADjn3nshxNPT0+3t7dnZmYBPMMbUajVE7HQ6WZZlWXZ+fn5wcKCUWi6XvV4PEafT6XQ6bTabSikiUkpZa9M0Xa1WUkrOOQB47znniPgPdu+9MWY+n3c6nWq1CgBJkvT7/SRJrq6uXl5eiOjx8bHX63HOV6sVEWmtx+Nxt9t1zsWi5XnunJNSAgCjT9jY2FBKNZtNay3nfDAYGGOur683Nzfb7XZRFI1G4/X1VUppjFksFnd3d8/Pz6PRyFprrS2KgjEGANZapdTX3Ofzuda6UqnMZrMsy25ubvr9/tHRkTFmMBhkWfbjxw+t9dbW1nw+Hw6Hq9UKESeTyXK5LIqCiDjnUQXlchkAxFphAFAul4UQWZYR0eXlpZRyb2+Pc26MqVarrVbr4eFhe3t7OBweHh62Wq2iKCqVSrvd1lpHUTrnYu71ev1r7s652JD9/f1SqQQAtVrNGFOpVNI0TZKk0+l0u93YgNlsdnp6GkIol8tR8kVRxJo454QQAMAAgBBiROTvudW6NJlNpUwIYTKZeQqz2bzWqFu7qlQ3f/58Km2UpUx++e1X59zbwggh3nNLRAGIiISS3nsmOCIKAgwADCAABB+4TIhwVQRGCEwwxCIElejZ3AipAlJaKufOM2QBaGlzoTRyAUwEAGBCJjJ33hPIJF3anAUEAPgU8d9HpbVSCjlHxAAAADHmzhERfan7f0VsZlThGkRkrfXeM8a+xR4ts7ZLHEQAEOfSd9k/OxE/ED0PAF9/6v+xhxDW4zNurtffYo8O+oz4sTiiAUB8k339ksT1F/a/Ad5VEEq/fEA7AAAAAElFTkSuQmCC" />
+    </g>
+  </g>
+</svg>

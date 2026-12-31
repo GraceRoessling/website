@@ -186,7 +186,8 @@
             923,
             1533
           ],
-          "png": "atin-cymochles-1600--01-scroll-verse.png"
+          "png": "atin-cymochles-1600--01-scroll-verse.png",
+          "archived_png": "fonts/samples/original-pngs/atin-cymochles-1600--01-scroll-verse.png"
         },
         {
           "label": "Illustrator monogram",
@@ -196,7 +197,8 @@
             981,
             1310
           ],
-          "png": "atin-cymochles-1600--02-illustrator-monogram.png"
+          "png": "atin-cymochles-1600--02-illustrator-monogram.png",
+          "archived_png": "fonts/samples/original-pngs/atin-cymochles-1600--02-illustrator-monogram.png"
         }
       ],
       "sha256": "a8fc525b7b59db9945092ce6e90d831aab6dd9170b4edb5df3189b94273110c8",
@@ -338,7 +340,8 @@
             971,
             1530
           ],
-          "png": "fights-cymochles-1600--01-scroll-verse.png"
+          "png": "fights-cymochles-1600--01-scroll-verse.png",
+          "archived_png": "fonts/samples/original-pngs/fights-cymochles-1600--01-scroll-verse.png"
         },
         {
           "label": "Illustrator monogram",
@@ -348,7 +351,8 @@
             285,
             1318
           ],
-          "png": "fights-cymochles-1600--02-illustrator-monogram.png"
+          "png": "fights-cymochles-1600--02-illustrator-monogram.png",
+          "archived_png": "fonts/samples/original-pngs/fights-cymochles-1600--02-illustrator-monogram.png"
         }
       ],
       "sha256": "04d9480d39108e1adbf066b1a2c3b697a0eaa88ca36b3c01a19c03737d48c4b4",
@@ -499,7 +503,8 @@
             872,
             1528
           ],
-          "png": "guileful-great-enchaunter-1600--01-scroll-verse.png"
+          "png": "guileful-great-enchaunter-1600--01-scroll-verse.png",
+          "archived_png": "fonts/samples/original-pngs/guileful-great-enchaunter-1600--01-scroll-verse.png"
         },
         {
           "label": "Ribbon lettering",
@@ -509,7 +514,8 @@
             211,
             1483
           ],
-          "png": "guileful-great-enchaunter-1600--02-ribbon-lettering.png"
+          "png": "guileful-great-enchaunter-1600--02-ribbon-lettering.png",
+          "archived_png": "fonts/samples/original-pngs/guileful-great-enchaunter-1600--02-ribbon-lettering.png"
         },
         {
           "label": "Illustrator monogram",
@@ -519,7 +525,8 @@
             281,
             1315
           ],
-          "png": "guileful-great-enchaunter-1600--03-illustrator-monogram.png"
+          "png": "guileful-great-enchaunter-1600--03-illustrator-monogram.png",
+          "archived_png": "fonts/samples/original-pngs/guileful-great-enchaunter-1600--03-illustrator-monogram.png"
         }
       ],
       "sha256": "b9808ee80d0c6528345e4f65049f5aa09a7e75a63fd2aa2b7fc72e99a2f16c62",
@@ -670,7 +677,8 @@
             267,
             579
           ],
-          "png": "ex-libris-peacock-1600--01-ex-initial-box.png"
+          "png": "ex-libris-peacock-1600--01-ex-initial-box.png",
+          "archived_png": "fonts/samples/original-pngs/ex-libris-peacock-1600--01-ex-initial-box.png"
         },
         {
           "label": "LIBRIS lettering box",
@@ -680,7 +688,8 @@
             268,
             1438
           ],
-          "png": "ex-libris-peacock-1600--02-libris-lettering-box.png"
+          "png": "ex-libris-peacock-1600--02-libris-lettering-box.png",
+          "archived_png": "fonts/samples/original-pngs/ex-libris-peacock-1600--02-libris-lettering-box.png"
         }
       ],
       "sha256": "658ec31f51f069033a73a62d593ecd640a09f40df6f7ebad253107ac1b69770a",
@@ -786,7 +795,8 @@
             493,
             550
           ],
-          "png": "william-morris-king-florus--01-decorated-title-lettering.png"
+          "png": "william-morris-king-florus--01-decorated-title-lettering.png",
+          "archived_png": "fonts/samples/original-pngs/william-morris-king-florus--01-decorated-title-lettering.png"
         },
         {
           "label": "Printed caption",
@@ -796,7 +806,8 @@
             492,
             756
           ],
-          "png": "william-morris-king-florus--02-printed-caption.png"
+          "png": "william-morris-king-florus--02-printed-caption.png",
+          "archived_png": "fonts/samples/original-pngs/william-morris-king-florus--02-printed-caption.png"
         }
       ],
       "sha256": "18d4b464e2ce7a0f3a2264bae855f48f3f2d0c7ff736a252298f52ec76e5b7bf",
@@ -920,7 +931,8 @@
             484,
             596
           ],
-          "png": "william-morris-land-of-living-men--01-decorated-title-text.png"
+          "png": "william-morris-land-of-living-men--01-decorated-title-text.png",
+          "archived_png": "fonts/samples/original-pngs/william-morris-land-of-living-men--01-decorated-title-text.png"
         },
         {
           "label": "Printed caption",
@@ -930,7 +942,8 @@
             525,
             780
           ],
-          "png": "william-morris-land-of-living-men--02-printed-caption.png"
+          "png": "william-morris-land-of-living-men--02-printed-caption.png",
+          "archived_png": "fonts/samples/original-pngs/william-morris-land-of-living-men--02-printed-caption.png"
         }
       ],
       "sha256": "c857cecfde1a22a8233c430621b85b4e27059b4109e3c2567fb3a1649c9a3c22",
@@ -1009,7 +1022,8 @@
             579,
             846
           ],
-          "png": "willliam-morris-love-is-enough-vines--01-attribution-caption.png"
+          "png": "willliam-morris-love-is-enough-vines--01-attribution-caption.png",
+          "archived_png": "fonts/samples/original-pngs/willliam-morris-love-is-enough-vines--01-attribution-caption.png"
         }
       ],
       "sha256": "033f9e17224ca8dd4c69e9fda81d223ae862324fb4a87d65c6996ca9bbe116da",
@@ -1070,7 +1084,8 @@
             510,
             773
           ],
-          "png": "william-morris-love-is-enough-more-vines--01-body-text-and-verse.png"
+          "png": "william-morris-love-is-enough-more-vines--01-body-text-and-verse.png",
+          "archived_png": "fonts/samples/original-pngs/william-morris-love-is-enough-more-vines--01-body-text-and-verse.png"
         },
         {
           "label": "Page number",
@@ -1080,7 +1095,8 @@
             513,
             834
           ],
-          "png": "william-morris-love-is-enough-more-vines--02-page-number.png"
+          "png": "william-morris-love-is-enough-more-vines--02-page-number.png",
+          "archived_png": "fonts/samples/original-pngs/william-morris-love-is-enough-more-vines--02-page-number.png"
         }
       ],
       "sha256": "93fe1d85fdbb1b9ef4c19bcc90144dea90f2101c3af59ccccf751d8535b571d7",
@@ -1213,7 +1229,8 @@
             507,
             358
           ],
-          "png": "william-morris-socialism-frame--01-upper-title-block.png"
+          "png": "william-morris-socialism-frame--01-upper-title-block.png",
+          "archived_png": "fonts/samples/original-pngs/william-morris-socialism-frame--01-upper-title-block.png"
         },
         {
           "label": "Framed SOCIALISM title",
@@ -1223,7 +1240,8 @@
             499,
             459
           ],
-          "png": "william-morris-socialism-frame--02-framed-socialism-title.png"
+          "png": "william-morris-socialism-frame--02-framed-socialism-title.png",
+          "archived_png": "fonts/samples/original-pngs/william-morris-socialism-frame--02-framed-socialism-title.png"
         },
         {
           "label": "Author and publisher block",
@@ -1233,7 +1251,8 @@
             534,
             605
           ],
-          "png": "william-morris-socialism-frame--03-author-and-publisher-block.png"
+          "png": "william-morris-socialism-frame--03-author-and-publisher-block.png",
+          "archived_png": "fonts/samples/original-pngs/william-morris-socialism-frame--03-author-and-publisher-block.png"
         },
         {
           "label": "Printed caption",
@@ -1243,7 +1262,8 @@
             531,
             864
           ],
-          "png": "william-morris-socialism-frame--04-printed-caption.png"
+          "png": "william-morris-socialism-frame--04-printed-caption.png",
+          "archived_png": "fonts/samples/original-pngs/william-morris-socialism-frame--04-printed-caption.png"
         }
       ],
       "sha256": "9d984b5584ce656081b5ed3fc0e90742779f48e545ff6dcb5f5e17bdf3f840e2",
@@ -1412,7 +1432,8 @@
             1029,
             71
           ],
-          "png": "vintage-engraved-tree-with-ribbons--01-plate-number.png"
+          "png": "vintage-engraved-tree-with-ribbons--01-plate-number.png",
+          "archived_png": "fonts/samples/original-pngs/vintage-engraved-tree-with-ribbons--01-plate-number.png"
         }
       ],
       "sha256": "c8d31c61fdc11e07657c6f6d13eb45417fbda47744196e220bb92183f95002d1",
@@ -1608,7 +1629,8 @@
             1029,
             71
           ],
-          "png": "antique-tree-engraving-with-medallions--01-plate-number.png"
+          "png": "antique-tree-engraving-with-medallions--01-plate-number.png",
+          "archived_png": "fonts/samples/original-pngs/antique-tree-engraving-with-medallions--01-plate-number.png"
         }
       ],
       "sha256": "69ea0c4e9274cde09a0bd1b6ced1f241e66a28c2ded50ac9bbfaed914bfacd1a",
@@ -1768,7 +1790,8 @@
             347,
             24
           ],
-          "png": "spanish-tree-of-knowledge--01-plate-number.png"
+          "png": "spanish-tree-of-knowledge--01-plate-number.png",
+          "archived_png": "fonts/samples/original-pngs/spanish-tree-of-knowledge--01-plate-number.png"
         }
       ],
       "sha256": "0916c00248770ecafc6170064a87647c30e8ef44f5aff6d53c39ae907b3a3c8c",
@@ -1928,7 +1951,8 @@
             285,
             167
           ],
-          "png": "original-tree-of-knowledge--01-upper-left-heading.png"
+          "png": "original-tree-of-knowledge--01-upper-left-heading.png",
+          "archived_png": "fonts/samples/original-pngs/original-tree-of-knowledge--01-upper-left-heading.png"
         },
         {
           "label": "Upper right heading",
@@ -1938,7 +1962,8 @@
             1199,
             167
           ],
-          "png": "original-tree-of-knowledge--02-upper-right-heading.png"
+          "png": "original-tree-of-knowledge--02-upper-right-heading.png",
+          "archived_png": "fonts/samples/original-pngs/original-tree-of-knowledge--02-upper-right-heading.png"
         },
         {
           "label": "Inscribed branch ribbons",
@@ -1948,7 +1973,8 @@
             1193,
             1004
           ],
-          "png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png"
+          "png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png",
+          "archived_png": "fonts/samples/original-pngs/original-tree-of-knowledge--03-inscribed-branch-ribbons.png"
         },
         {
           "label": "Left name scroll",
@@ -1958,7 +1984,8 @@
             218,
             1341
           ],
-          "png": "original-tree-of-knowledge--04-left-name-scroll.png"
+          "png": "original-tree-of-knowledge--04-left-name-scroll.png",
+          "archived_png": "fonts/samples/original-pngs/original-tree-of-knowledge--04-left-name-scroll.png"
         },
         {
           "label": "Right name scroll",
@@ -1968,7 +1995,8 @@
             1170,
             1345
           ],
-          "png": "original-tree-of-knowledge--05-right-name-scroll.png"
+          "png": "original-tree-of-knowledge--05-right-name-scroll.png",
+          "archived_png": "fonts/samples/original-pngs/original-tree-of-knowledge--05-right-name-scroll.png"
         },
         {
           "label": "Inscribed root labels",
@@ -1978,7 +2006,8 @@
             1184,
             1785
           ],
-          "png": "original-tree-of-knowledge--06-inscribed-root-labels.png"
+          "png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "archived_png": "fonts/samples/original-pngs/original-tree-of-knowledge--06-inscribed-root-labels.png"
         },
         {
           "label": "Bottom print mark",
@@ -1988,7 +2017,8 @@
             1124,
             1859
           ],
-          "png": "original-tree-of-knowledge--07-bottom-print-mark.png"
+          "png": "original-tree-of-knowledge--07-bottom-print-mark.png",
+          "archived_png": "fonts/samples/original-pngs/original-tree-of-knowledge--07-bottom-print-mark.png"
         }
       ],
       "sha256": "6fc8ad0e8f91a81811a9949c3f7701f75694d918ae346309f75a14f2d9ecba6d",
@@ -5004,7 +5034,8 @@
             1035,
             1586
           ],
-          "png": "chintz-pattern-1600--01-bottom-title-and-imprint.png"
+          "png": "chintz-pattern-1600--01-bottom-title-and-imprint.png",
+          "archived_png": "fonts/samples/original-pngs/chintz-pattern-1600--01-bottom-title-and-imprint.png"
         },
         {
           "label": "Plate number",
@@ -5014,7 +5045,8 @@
             1045,
             42
           ],
-          "png": "chintz-pattern-1600--02-plate-number.png"
+          "png": "chintz-pattern-1600--02-plate-number.png",
+          "archived_png": "fonts/samples/original-pngs/chintz-pattern-1600--02-plate-number.png"
         }
       ],
       "sha256": "9f5ec07971f5002b219d56f8c364ffa2e3f9201d4b61950a0f39207aece11ad4",

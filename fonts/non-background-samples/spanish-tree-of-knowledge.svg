@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" width="1032" height="227" viewBox="0 0 1032 227">
+  <title>Transparent lettering — spanish_tree_of_knowledge.png</title>
+  <desc>Original text samples grouped by reference. Embedded raster lettering, not retyped or traced. Paper, ornament, and frames removed; letter counters transparent; source ink colors and decorated initials retained.</desc>
+  <g id="labels" inkscape:groupmode="layer" inkscape:label="Labels (hide for lettering only)">
+    <text x="24" y="30" font-family="sans-serif" font-size="20" fill="#49433d">spanish_tree_of_knowledge.png</text>
+    <text x="24" y="56" font-family="sans-serif" font-size="12" fill="#49433d">1 samples · transparent lettering</text>
+    <text x="202.0" y="185" font-family="sans-serif" font-size="11" fill="#49433d">01 · Plate number</text>
+  </g>
+  <g id="samples" inkscape:groupmode="layer" inkscape:label="Lettering">
+    <g id="sample-01" inkscape:label="01 Plate number">
+      <title>Plate number</title>
+      <desc>Original-color lettering mask; paper and surrounding ornament removed</desc>
+      <image x="202.0" y="90" width="124" height="72" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAASCAYAAACjMAXnAAAAQElEQVR42mNgGAWjAAqunj3wf8h74t61k/W45JioZcnDm2eM0cUe3Djt8+fPn7ShFVwPbpz2GU35o2AUjIIhDQAD9hIROit/awAAAABJRU5ErkJggg==" />
+    </g>
+  </g>
+</svg>

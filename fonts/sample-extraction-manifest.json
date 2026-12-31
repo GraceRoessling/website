@@ -1,0 +1,1571 @@
+{
+  "schema_version": 1,
+  "method": "Local source-pixel alpha masks; no retyping or font substitution.",
+  "sources": [
+    {
+      "source_id": "atin-cymochles-1600",
+      "reference": "references/atin-cymochles-1600.jpg",
+      "reference_sha256": "a8fc525b7b59db9945092ce6e90d831aab6dd9170b4edb5df3189b94273110c8",
+      "grouped_svg": "samples/atin-cymochles-1600.svg",
+      "transparent_svg": "non-background-samples/atin-cymochles-1600.svg",
+      "original_samples": [
+        {
+          "png": "samples/original-pngs/atin-cymochles-1600--01-scroll-verse.png",
+          "sha256": "921722d58cfee9a636c1620ebb574030c918e2c49ace154050839c04651ec559"
+        },
+        {
+          "png": "samples/original-pngs/atin-cymochles-1600--02-illustrator-monogram.png",
+          "sha256": "9a054a3834984987ee210f496f53763c07aecfc7174fdbb1930e8d8c5061781b"
+        }
+      ],
+      "samples": [
+        {
+          "id": "01",
+          "label": "Scroll verse",
+          "parent_png": "atin-cymochles-1600--01-scroll-verse.png",
+          "parent_sample": 1,
+          "source_box": [
+            324,
+            1360,
+            923,
+            1533
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 24976,
+          "transparent_pixels": 76303
+        },
+        {
+          "id": "02",
+          "label": "Illustrator monogram",
+          "parent_png": "atin-cymochles-1600--02-illustrator-monogram.png",
+          "parent_sample": 2,
+          "source_box": [
+            927,
+            1261,
+            981,
+            1310
+          ],
+          "method": "Monogram ink retained; surrounding square border excluded",
+          "opaque_pixels": 553,
+          "transparent_pixels": 2022
+        }
+      ]
+    },
+    {
+      "source_id": "fights-cymochles-1600",
+      "reference": "references/fights-cymochles-1600.jpg",
+      "reference_sha256": "04d9480d39108e1adbf066b1a2c3b697a0eaa88ca36b3c01a19c03737d48c4b4",
+      "grouped_svg": "samples/fights-cymochles-1600.svg",
+      "transparent_svg": "non-background-samples/fights-cymochles-1600.svg",
+      "original_samples": [
+        {
+          "png": "samples/original-pngs/fights-cymochles-1600--01-scroll-verse.png",
+          "sha256": "d180eb8965672115d860e0da2d8fd46f1db822b49b673ae79f6ca71aea769e80"
+        },
+        {
+          "png": "samples/original-pngs/fights-cymochles-1600--02-illustrator-monogram.png",
+          "sha256": "cfbf2ec3799010f28b067cfa1464eb4e3261cb2887b432bc738d14ea116324bc"
+        }
+      ],
+      "samples": [
+        {
+          "id": "01",
+          "label": "Scroll verse",
+          "parent_png": "fights-cymochles-1600--01-scroll-verse.png",
+          "parent_sample": 1,
+          "source_box": [
+            321,
+            1376,
+            971,
+            1530
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 25794,
+          "transparent_pixels": 71964
+        },
+        {
+          "id": "02",
+          "label": "Illustrator monogram",
+          "parent_png": "fights-cymochles-1600--02-illustrator-monogram.png",
+          "parent_sample": 2,
+          "source_box": [
+            236,
+            1266,
+            285,
+            1318
+          ],
+          "method": "Monogram ink retained; surrounding square border excluded",
+          "opaque_pixels": 543,
+          "transparent_pixels": 1948
+        }
+      ]
+    },
+    {
+      "source_id": "guileful-great-enchaunter-1600",
+      "reference": "references/guileful-great-enchaunter-1600.jpg",
+      "reference_sha256": "b9808ee80d0c6528345e4f65049f5aa09a7e75a63fd2aa2b7fc72e99a2f16c62",
+      "grouped_svg": "samples/guileful-great-enchaunter-1600.svg",
+      "transparent_svg": "non-background-samples/guileful-great-enchaunter-1600.svg",
+      "original_samples": [
+        {
+          "png": "samples/original-pngs/guileful-great-enchaunter-1600--01-scroll-verse.png",
+          "sha256": "fbbb978fbd199ba930c9b672b15c242339e6c12378e598535378d62b4e121ab8"
+        },
+        {
+          "png": "samples/original-pngs/guileful-great-enchaunter-1600--02-ribbon-lettering.png",
+          "sha256": "ad9cad47bc011fbf911746c6b9663b1b1e5336e6978c2b30da1027a69feeeee3"
+        },
+        {
+          "png": "samples/original-pngs/guileful-great-enchaunter-1600--03-illustrator-monogram.png",
+          "sha256": "f618867b8435b178b360965c14744bd3db8980be03afda283334e96f750d87de"
+        }
+      ],
+      "samples": [
+        {
+          "id": "01",
+          "label": "Scroll verse",
+          "parent_png": "guileful-great-enchaunter-1600--01-scroll-verse.png",
+          "parent_sample": 1,
+          "source_box": [
+            340,
+            1378,
+            872,
+            1528
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 30525,
+          "transparent_pixels": 46708
+        },
+        {
+          "id": "02",
+          "label": "Ribbon lettering",
+          "parent_png": "guileful-great-enchaunter-1600--02-ribbon-lettering.png",
+          "parent_sample": 2,
+          "source_box": [
+            88,
+            1376,
+            211,
+            1483
+          ],
+          "method": "Angled ribbon lettering isolated; ribbon edges and arrow decoration excluded",
+          "opaque_pixels": 918,
+          "transparent_pixels": 12131
+        },
+        {
+          "id": "03",
+          "label": "Illustrator monogram",
+          "parent_png": "guileful-great-enchaunter-1600--03-illustrator-monogram.png",
+          "parent_sample": 3,
+          "source_box": [
+            235,
+            1267,
+            281,
+            1315
+          ],
+          "method": "Monogram ink retained; surrounding square border excluded",
+          "opaque_pixels": 779,
+          "transparent_pixels": 1361
+        }
+      ]
+    },
+    {
+      "source_id": "ex-libris-peacock-1600",
+      "reference": "references/ex-libris-peacock-1600.jpg",
+      "reference_sha256": "658ec31f51f069033a73a62d593ecd640a09f40df6f7ebad253107ac1b69770a",
+      "grouped_svg": "samples/ex-libris-peacock-1600.svg",
+      "transparent_svg": "non-background-samples/ex-libris-peacock-1600.svg",
+      "original_samples": [
+        {
+          "png": "samples/original-pngs/ex-libris-peacock-1600--01-ex-initial-box.png",
+          "sha256": "ecab614eea54ad7528f5e3f64c20883009c52b275ba43f5447b6e4e29e41c54e"
+        },
+        {
+          "png": "samples/original-pngs/ex-libris-peacock-1600--02-libris-lettering-box.png",
+          "sha256": "8e1cadf9d466ffd023f6b5951bae0515405d59c467949378541ab5df6d2fb30d"
+        }
+      ],
+      "samples": [
+        {
+          "id": "01",
+          "label": "EX initial box",
+          "parent_png": "ex-libris-peacock-1600--01-ex-initial-box.png",
+          "parent_sample": 1,
+          "source_box": [
+            132,
+            440,
+            267,
+            579
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 3430,
+          "transparent_pixels": 15225
+        },
+        {
+          "id": "02",
+          "label": "LIBRIS lettering box",
+          "parent_png": "ex-libris-peacock-1600--02-libris-lettering-box.png",
+          "parent_sample": 2,
+          "source_box": [
+            132,
+            1306,
+            268,
+            1438
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 6655,
+          "transparent_pixels": 11094
+        }
+      ]
+    },
+    {
+      "source_id": "william-morris-king-florus",
+      "reference": "references/william_morris_king_florus.png",
+      "reference_sha256": "18d4b464e2ce7a0f3a2264bae855f48f3f2d0c7ff736a252298f52ec76e5b7bf",
+      "grouped_svg": "samples/william-morris-king-florus.svg",
+      "transparent_svg": "non-background-samples/william-morris-king-florus.svg",
+      "original_samples": [
+        {
+          "png": "samples/original-pngs/william-morris-king-florus--01-decorated-title-lettering.png",
+          "sha256": "bff795ffedc2179b949d818245d95b36e9a9d36ad4ee4cd32a43b75d652768cd"
+        },
+        {
+          "png": "samples/original-pngs/william-morris-king-florus--02-printed-caption.png",
+          "sha256": "24aee66966b6f549292d6171f90bac153a7392042a8ddd05f5473ce101c4e7de"
+        }
+      ],
+      "samples": [
+        {
+          "id": "01",
+          "label": "Decorated title lettering",
+          "parent_png": "william-morris-king-florus--01-decorated-title-lettering.png",
+          "parent_sample": 1,
+          "source_box": [
+            208,
+            164,
+            493,
+            550
+          ],
+          "method": "Source white-letter connected components with original black outline pixels retained",
+          "letter_component_ids": [
+            6,
+            9,
+            20,
+            23,
+            24,
+            25,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            61,
+            64,
+            70,
+            74,
+            75,
+            76,
+            87,
+            89,
+            91,
+            92,
+            113,
+            137,
+            139,
+            140,
+            141,
+            142,
+            149,
+            150
+          ],
+          "opaque_pixels": 18826,
+          "transparent_pixels": 82757
+        },
+        {
+          "id": "02",
+          "label": "Printed caption",
+          "parent_png": "william-morris-king-florus--02-printed-caption.png",
+          "parent_sample": 2,
+          "source_box": [
+            142,
+            736,
+            492,
+            756
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 1581,
+          "transparent_pixels": 5287
+        }
+      ]
+    },
+    {
+      "source_id": "william-morris-land-of-living-men",
+      "reference": "references/william_morris_land_of_living_men.png",
+      "reference_sha256": "c857cecfde1a22a8233c430621b85b4e27059b4109e3c2567fb3a1649c9a3c22",
+      "grouped_svg": "samples/william-morris-land-of-living-men.svg",
+      "transparent_svg": "non-background-samples/william-morris-land-of-living-men.svg",
+      "original_samples": [
+        {
+          "png": "samples/original-pngs/william-morris-land-of-living-men--01-decorated-title-text.png",
+          "sha256": "1bff75f247be128fa8d915d4d51260ba140bf3c8ea0bb79e32036d10a0d99c39"
+        },
+        {
+          "png": "samples/original-pngs/william-morris-land-of-living-men--02-printed-caption.png",
+          "sha256": "e701621c8bdfc021490473d67e57f17d9563341db3bc5ce2a9d9fa8321053a79"
+        }
+      ],
+      "samples": [
+        {
+          "id": "01",
+          "label": "Decorated title text",
+          "parent_png": "william-morris-land-of-living-men--01-decorated-title-text.png",
+          "parent_sample": 1,
+          "source_box": [
+            175,
+            150,
+            484,
+            596
+          ],
+          "method": "Thick-stroke Gothic lettering separated from fine floral ground; decorated initials retain internal white ornament and original black outlines",
+          "initials": [
+            "G",
+            "P",
+            "L",
+            "L",
+            "M"
+          ],
+          "opaque_pixels": 23896,
+          "transparent_pixels": 98624
+        },
+        {
+          "id": "02",
+          "label": "Printed caption",
+          "parent_png": "william-morris-land-of-living-men--02-printed-caption.png",
+          "parent_sample": 2,
+          "source_box": [
+            75,
+            744,
+            525,
+            780
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 2927,
+          "transparent_pixels": 12902
+        }
+      ]
+    },
+    {
+      "source_id": "willliam-morris-love-is-enough-vines",
+      "reference": "references/willliam_morris_love_is_enough_vines.png",
+      "reference_sha256": "033f9e17224ca8dd4c69e9fda81d223ae862324fb4a87d65c6996ca9bbe116da",
+      "grouped_svg": "samples/willliam-morris-love-is-enough-vines.svg",
+      "transparent_svg": "non-background-samples/willliam-morris-love-is-enough-vines.svg",
+      "original_samples": [
+        {
+          "png": "samples/original-pngs/willliam-morris-love-is-enough-vines--01-attribution-caption.png",
+          "sha256": "487a2a9ab286a2acaa2d39ba465fe4e71bafbe2cf8b0d546700eb4a64352fd1c"
+        }
+      ],
+      "samples": [
+        {
+          "id": "01",
+          "label": "Attribution caption",
+          "parent_png": "willliam-morris-love-is-enough-vines--01-attribution-caption.png",
+          "parent_sample": 1,
+          "source_box": [
+            131,
+            802,
+            579,
+            846
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 3612,
+          "transparent_pixels": 15766
+        }
+      ]
+    },
+    {
+      "source_id": "william-morris-love-is-enough-more-vines",
+      "reference": "references/william_morris_love_is_enough_more_vines.png",
+      "reference_sha256": "93fe1d85fdbb1b9ef4c19bcc90144dea90f2101c3af59ccccf751d8535b571d7",
+      "grouped_svg": "samples/william-morris-love-is-enough-more-vines.svg",
+      "transparent_svg": "non-background-samples/william-morris-love-is-enough-more-vines.svg",
+      "original_samples": [
+        {
+          "png": "samples/original-pngs/william-morris-love-is-enough-more-vines--01-body-text-and-verse.png",
+          "sha256": "65ddb7fae5268c529e3761601d9ea5e672d974b291b19628c87a6a2475820dc0"
+        },
+        {
+          "png": "samples/original-pngs/william-morris-love-is-enough-more-vines--02-page-number.png",
+          "sha256": "5d6edb69a39872b57c41f5c65d603ed2f403d6edd7eb221b6bc25c28ad844e0b"
+        }
+      ],
+      "samples": [
+        {
+          "id": "01",
+          "label": "Body text and verse",
+          "parent_png": "william-morris-love-is-enough-more-vines--01-body-text-and-verse.png",
+          "parent_sample": 1,
+          "source_box": [
+            116,
+            142,
+            510,
+            773
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 61711,
+          "transparent_pixels": 183806
+        },
+        {
+          "id": "02",
+          "label": "Page number",
+          "parent_png": "william-morris-love-is-enough-more-vines--02-page-number.png",
+          "parent_sample": 2,
+          "source_box": [
+            463,
+            813,
+            513,
+            834
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 293,
+          "transparent_pixels": 737
+        }
+      ]
+    },
+    {
+      "source_id": "william-morris-socialism-frame",
+      "reference": "references/william_morris_socialism_frame.png",
+      "reference_sha256": "9d984b5584ce656081b5ed3fc0e90742779f48e545ff6dcb5f5e17bdf3f840e2",
+      "grouped_svg": "samples/william-morris-socialism-frame.svg",
+      "transparent_svg": "non-background-samples/william-morris-socialism-frame.svg",
+      "original_samples": [
+        {
+          "png": "samples/original-pngs/william-morris-socialism-frame--01-upper-title-block.png",
+          "sha256": "28d4644318811602956826dda3944ebf5bce70ce01e07b61f16fd32b6f3d0863"
+        },
+        {
+          "png": "samples/original-pngs/william-morris-socialism-frame--02-framed-socialism-title.png",
+          "sha256": "05680a49a3ab300984a88b9c83c8c704cc5201b68cb0cc82e8e409c4f7e22dc0"
+        },
+        {
+          "png": "samples/original-pngs/william-morris-socialism-frame--03-author-and-publisher-block.png",
+          "sha256": "0e5db13b2797a51a6946fdbf5662d1e60820c5b2a8b06ed02b42744b64b86bf6"
+        },
+        {
+          "png": "samples/original-pngs/william-morris-socialism-frame--04-printed-caption.png",
+          "sha256": "2d9f2da03059c14e9d5e00c0770e143963ddf293ce4172fabb2920cc157e2398"
+        }
+      ],
+      "samples": [
+        {
+          "id": "01",
+          "label": "Upper title block",
+          "parent_png": "william-morris-socialism-frame--01-upper-title-block.png",
+          "parent_sample": 1,
+          "source_box": [
+            93,
+            190,
+            507,
+            358
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 8930,
+          "transparent_pixels": 60288
+        },
+        {
+          "id": "02",
+          "label": "Framed SOCIALISM title",
+          "parent_png": "william-morris-socialism-frame--02-framed-socialism-title.png",
+          "parent_sample": 2,
+          "source_box": [
+            102,
+            365,
+            499,
+            459
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 9272,
+          "transparent_pixels": 27796
+        },
+        {
+          "id": "03",
+          "label": "Author and publisher block",
+          "parent_png": "william-morris-socialism-frame--03-author-and-publisher-block.png",
+          "parent_sample": 3,
+          "source_box": [
+            71,
+            462,
+            534,
+            605
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 10744,
+          "transparent_pixels": 55034
+        },
+        {
+          "id": "04",
+          "label": "Printed caption",
+          "parent_png": "william-morris-socialism-frame--04-printed-caption.png",
+          "parent_sample": 4,
+          "source_box": [
+            71,
+            831,
+            531,
+            864
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 2569,
+          "transparent_pixels": 12370
+        }
+      ]
+    },
+    {
+      "source_id": "vintage-engraved-tree-with-ribbons",
+      "reference": "references/Vintage Engraved Tree with Ribbons.png",
+      "reference_sha256": "c8d31c61fdc11e07657c6f6d13eb45417fbda47744196e220bb92183f95002d1",
+      "grouped_svg": "samples/vintage-engraved-tree-with-ribbons.svg",
+      "transparent_svg": "non-background-samples/vintage-engraved-tree-with-ribbons.svg",
+      "original_samples": [
+        {
+          "png": "samples/original-pngs/vintage-engraved-tree-with-ribbons--01-plate-number.png",
+          "sha256": "32e93cba737ca1a72fccf4af5b16015e408cf18e667be19efe627ec60784adf6"
+        }
+      ],
+      "samples": [
+        {
+          "id": "01",
+          "label": "Plate number",
+          "parent_png": "vintage-engraved-tree-with-ribbons--01-plate-number.png",
+          "parent_sample": 1,
+          "source_box": [
+            935,
+            18,
+            1029,
+            71
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 280,
+          "transparent_pixels": 4660
+        }
+      ]
+    },
+    {
+      "source_id": "antique-tree-engraving-with-medallions",
+      "reference": "references/Antique Tree Engraving with Medallions.png",
+      "reference_sha256": "69ea0c4e9274cde09a0bd1b6ced1f241e66a28c2ded50ac9bbfaed914bfacd1a",
+      "grouped_svg": "samples/antique-tree-engraving-with-medallions.svg",
+      "transparent_svg": "non-background-samples/antique-tree-engraving-with-medallions.svg",
+      "original_samples": [
+        {
+          "png": "samples/original-pngs/antique-tree-engraving-with-medallions--01-plate-number.png",
+          "sha256": "8babc07ebd00b434528e470e9a948e185f0cb4d2412096c7c9b22f841f792a7d"
+        }
+      ],
+      "samples": [
+        {
+          "id": "01",
+          "label": "Plate number",
+          "parent_png": "antique-tree-engraving-with-medallions--01-plate-number.png",
+          "parent_sample": 1,
+          "source_box": [
+            935,
+            18,
+            1029,
+            71
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 308,
+          "transparent_pixels": 4639
+        }
+      ]
+    },
+    {
+      "source_id": "spanish-tree-of-knowledge",
+      "reference": "references/spanish_tree_of_knowledge.png",
+      "reference_sha256": "0916c00248770ecafc6170064a87647c30e8ef44f5aff6d53c39ae907b3a3c8c",
+      "grouped_svg": "samples/spanish-tree-of-knowledge.svg",
+      "transparent_svg": "non-background-samples/spanish-tree-of-knowledge.svg",
+      "original_samples": [
+        {
+          "png": "samples/original-pngs/spanish-tree-of-knowledge--01-plate-number.png",
+          "sha256": "6843861c82f2329d44012a61ab5f72371e8e6785ccdb9ceea59635124a6c8a36"
+        }
+      ],
+      "samples": [
+        {
+          "id": "01",
+          "label": "Plate number",
+          "parent_png": "spanish-tree-of-knowledge--01-plate-number.png",
+          "parent_sample": 1,
+          "source_box": [
+            316,
+            6,
+            347,
+            24
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 1,
+          "transparent_pixels": 552
+        }
+      ]
+    },
+    {
+      "source_id": "original-tree-of-knowledge",
+      "reference": "references/original_tree_of_knowledge.jpg",
+      "reference_sha256": "6fc8ad0e8f91a81811a9949c3f7701f75694d918ae346309f75a14f2d9ecba6d",
+      "grouped_svg": "samples/original-tree-of-knowledge.svg",
+      "transparent_svg": "non-background-samples/original-tree-of-knowledge.svg",
+      "original_samples": [
+        {
+          "png": "samples/original-pngs/original-tree-of-knowledge--01-upper-left-heading.png",
+          "sha256": "ab1d613e1c34ab742cdf5cec7d2c40f81708f65e17d2e27e0cf9c735d5a91aa9"
+        },
+        {
+          "png": "samples/original-pngs/original-tree-of-knowledge--02-upper-right-heading.png",
+          "sha256": "0f8cc59b01424be4a465bfb16ef07f8b67d2aad9b9dcdb4a2a2dd21cbcb65bee"
+        },
+        {
+          "png": "samples/original-pngs/original-tree-of-knowledge--03-inscribed-branch-ribbons.png",
+          "sha256": "cdb8a5bbac379b8caabece8a72d612ff0457f8e0e458dadc2c469c5753c18e69"
+        },
+        {
+          "png": "samples/original-pngs/original-tree-of-knowledge--04-left-name-scroll.png",
+          "sha256": "9b229de42a96f0f602332b2968999af958d7568658075933b1c6d6286f6c3318"
+        },
+        {
+          "png": "samples/original-pngs/original-tree-of-knowledge--05-right-name-scroll.png",
+          "sha256": "71ef4f94c6aca6720cdfcb72bb77d26a4e94effbe0a9e7322effda7670e56269"
+        },
+        {
+          "png": "samples/original-pngs/original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "sha256": "d39872d52d723d85a6cb5377c2b1e886f7f289fd84ab0a8c07dbaf71cf222485"
+        },
+        {
+          "png": "samples/original-pngs/original-tree-of-knowledge--07-bottom-print-mark.png",
+          "sha256": "64d83d6a3da4a17ab615af639d49f53e6f7a859bc845568821d0f7ac97bafbb6"
+        }
+      ],
+      "samples": [
+        {
+          "id": "01",
+          "label": "Upper left heading",
+          "parent_png": "original-tree-of-knowledge--01-upper-left-heading.png",
+          "parent_sample": 1,
+          "source_box": [
+            67,
+            66,
+            285,
+            167
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 4667,
+          "transparent_pixels": 16664
+        },
+        {
+          "id": "02",
+          "label": "Upper right heading",
+          "parent_png": "original-tree-of-knowledge--02-upper-right-heading.png",
+          "parent_sample": 2,
+          "source_box": [
+            977,
+            66,
+            1199,
+            167
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 5339,
+          "transparent_pixels": 15874
+        },
+        {
+          "id": "03-label-01",
+          "label": "Upper left vertical",
+          "parent_png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png",
+          "parent_sample": 3,
+          "source_box": [
+            469,
+            185,
+            511,
+            289
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "centerline_normalized": [
+            [
+              382,
+              99
+            ],
+            [
+              383,
+              150
+            ]
+          ],
+          "width_normalized": 27,
+          "opaque_pixels": 1838,
+          "transparent_pixels": 2352
+        },
+        {
+          "id": "03-label-02",
+          "label": "Upper center left",
+          "parent_png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png",
+          "parent_sample": 3,
+          "source_box": [
+            562,
+            183,
+            616,
+            291
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "centerline_normalized": [
+            [
+              466,
+              99
+            ],
+            [
+              454,
+              150
+            ]
+          ],
+          "width_normalized": 26,
+          "opaque_pixels": 2030,
+          "transparent_pixels": 3653
+        },
+        {
+          "id": "03-label-03",
+          "label": "Upper center right",
+          "parent_png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png",
+          "parent_sample": 3,
+          "source_box": [
+            644,
+            183,
+            707,
+            291
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "centerline_normalized": [
+            [
+              519,
+              100
+            ],
+            [
+              536,
+              149
+            ]
+          ],
+          "width_normalized": 27,
+          "opaque_pixels": 1716,
+          "transparent_pixels": 4961
+        },
+        {
+          "id": "03-label-04",
+          "label": "Upper right vertical",
+          "parent_png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png",
+          "parent_sample": 3,
+          "source_box": [
+            760,
+            201,
+            806,
+            297
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "centerline_normalized": [
+            [
+              609,
+              108
+            ],
+            [
+              613,
+              154
+            ]
+          ],
+          "width_normalized": 27,
+          "opaque_pixels": 1713,
+          "transparent_pixels": 2563
+        },
+        {
+          "id": "03-label-05",
+          "label": "Upper left diagonal",
+          "parent_png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png",
+          "parent_sample": 3,
+          "source_box": [
+            270,
+            321,
+            343,
+            435
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "centerline_normalized": [
+            [
+              226,
+              174
+            ],
+            [
+              252,
+              224
+            ]
+          ],
+          "width_normalized": 27,
+          "opaque_pixels": 1495,
+          "transparent_pixels": 6614
+        },
+        {
+          "id": "03-label-06",
+          "label": "Left inner vertical",
+          "parent_png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png",
+          "parent_sample": 3,
+          "source_box": [
+            477,
+            355,
+            524,
+            464
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "centerline_normalized": [
+            [
+              388,
+              189
+            ],
+            [
+              393,
+              242
+            ]
+          ],
+          "width_normalized": 27,
+          "opaque_pixels": 1872,
+          "transparent_pixels": 3088
+        },
+        {
+          "id": "03-label-07",
+          "label": "Right inner vertical",
+          "parent_png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png",
+          "parent_sample": 3,
+          "source_box": [
+            753,
+            351,
+            799,
+            464
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "centerline_normalized": [
+            [
+              604,
+              187
+            ],
+            [
+              608,
+              242
+            ]
+          ],
+          "width_normalized": 27,
+          "opaque_pixels": 1890,
+          "transparent_pixels": 3146
+        },
+        {
+          "id": "03-label-08",
+          "label": "Upper right diagonal",
+          "parent_png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png",
+          "parent_sample": 3,
+          "source_box": [
+            935,
+            341,
+            990,
+            445
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "centerline_normalized": [
+            [
+              757,
+              183
+            ],
+            [
+              746,
+              231
+            ]
+          ],
+          "width_normalized": 27,
+          "opaque_pixels": 1851,
+          "transparent_pixels": 3621
+        },
+        {
+          "id": "03-label-09",
+          "label": "Middle left",
+          "parent_png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png",
+          "parent_sample": 3,
+          "source_box": [
+            383,
+            513,
+            446,
+            623
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "centerline_normalized": [
+            [
+              314,
+              274
+            ],
+            [
+              333,
+              324
+            ]
+          ],
+          "width_normalized": 27,
+          "opaque_pixels": 1759,
+          "transparent_pixels": 4964
+        },
+        {
+          "id": "03-label-10",
+          "label": "Middle right",
+          "parent_png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png",
+          "parent_sample": 3,
+          "source_box": [
+            843,
+            515,
+            894,
+            623
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "centerline_normalized": [
+            [
+              682,
+              274
+            ],
+            [
+              674,
+              325
+            ]
+          ],
+          "width_normalized": 27,
+          "opaque_pixels": 1566,
+          "transparent_pixels": 3754
+        },
+        {
+          "id": "03-label-11",
+          "label": "Lower left diagonal",
+          "parent_png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png",
+          "parent_sample": 3,
+          "source_box": [
+            270,
+            593,
+            348,
+            685
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "centerline_normalized": [
+            [
+              224,
+              319
+            ],
+            [
+              258,
+              354
+            ]
+          ],
+          "width_normalized": 27,
+          "opaque_pixels": 1291,
+          "transparent_pixels": 5743
+        },
+        {
+          "id": "03-label-12",
+          "label": "Lower right diagonal",
+          "parent_png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png",
+          "parent_sample": 3,
+          "source_box": [
+            914,
+            604,
+            984,
+            693
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "centerline_normalized": [
+            [
+              754,
+              324
+            ],
+            [
+              728,
+              359
+            ]
+          ],
+          "width_normalized": 27,
+          "opaque_pixels": 1081,
+          "transparent_pixels": 4994
+        },
+        {
+          "id": "03-label-13",
+          "label": "Lower left inner",
+          "parent_png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png",
+          "parent_sample": 3,
+          "source_box": [
+            393,
+            742,
+            461,
+            832
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "centerline_normalized": [
+            [
+              322,
+              396
+            ],
+            [
+              344,
+              433
+            ]
+          ],
+          "width_normalized": 28,
+          "opaque_pixels": 1374,
+          "transparent_pixels": 4616
+        },
+        {
+          "id": "03-label-14",
+          "label": "Lower right inner",
+          "parent_png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png",
+          "parent_sample": 3,
+          "source_box": [
+            780,
+            759,
+            846,
+            847
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "centerline_normalized": [
+            [
+              645,
+              405
+            ],
+            [
+              624,
+              441
+            ]
+          ],
+          "width_normalized": 27,
+          "opaque_pixels": 1178,
+          "transparent_pixels": 4500
+        },
+        {
+          "id": "03-label-15",
+          "label": "Lowest left",
+          "parent_png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png",
+          "parent_sample": 3,
+          "source_box": [
+            278,
+            836,
+            344,
+            918
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "centerline_normalized": [
+            [
+              231,
+              446
+            ],
+            [
+              254,
+              478
+            ]
+          ],
+          "width_normalized": 27,
+          "opaque_pixels": 885,
+          "transparent_pixels": 4361
+        },
+        {
+          "id": "03-label-16",
+          "label": "Lowest right",
+          "parent_png": "original-tree-of-knowledge--03-inscribed-branch-ribbons.png",
+          "parent_sample": 3,
+          "source_box": [
+            904,
+            846,
+            969,
+            930
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "centerline_normalized": [
+            [
+              741,
+              451
+            ],
+            [
+              721,
+              485
+            ]
+          ],
+          "width_normalized": 28,
+          "opaque_pixels": 1071,
+          "transparent_pixels": 4265
+        },
+        {
+          "id": "04",
+          "label": "Left name scroll",
+          "parent_png": "original-tree-of-knowledge--04-left-name-scroll.png",
+          "parent_sample": 4,
+          "source_box": [
+            68,
+            1258,
+            218,
+            1341
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 2695,
+          "transparent_pixels": 9480
+        },
+        {
+          "id": "05",
+          "label": "Right name scroll",
+          "parent_png": "original-tree-of-knowledge--05-right-name-scroll.png",
+          "parent_sample": 5,
+          "source_box": [
+            995,
+            1252,
+            1170,
+            1345
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 2387,
+          "transparent_pixels": 13166
+        },
+        {
+          "id": "06-label-01",
+          "label": "Left root 1",
+          "parent_png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "parent_sample": 6,
+          "source_box": [
+            106,
+            1327,
+            156,
+            1406
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "ellipse_normalized": [
+            102,
+            720,
+            17,
+            19
+          ],
+          "opaque_pixels": 1128,
+          "transparent_pixels": 2674
+        },
+        {
+          "id": "06-label-02",
+          "label": "Left root 2",
+          "parent_png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "parent_sample": 6,
+          "source_box": [
+            78,
+            1435,
+            128,
+            1518
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "ellipse_normalized": [
+            80,
+            778,
+            17,
+            20
+          ],
+          "opaque_pixels": 1348,
+          "transparent_pixels": 2643
+        },
+        {
+          "id": "06-label-03",
+          "label": "Left root 3",
+          "parent_png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "parent_sample": 6,
+          "source_box": [
+            78,
+            1522,
+            128,
+            1605
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "ellipse_normalized": [
+            80,
+            824,
+            17,
+            20
+          ],
+          "opaque_pixels": 1111,
+          "transparent_pixels": 2906
+        },
+        {
+          "id": "06-label-04",
+          "label": "Left root 4",
+          "parent_png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "parent_sample": 6,
+          "source_box": [
+            76,
+            1621,
+            129,
+            1704
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "ellipse_normalized": [
+            80,
+            876,
+            18,
+            20
+          ],
+          "opaque_pixels": 1362,
+          "transparent_pixels": 2825
+        },
+        {
+          "id": "06-label-05",
+          "label": "Bottom root 1",
+          "parent_png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "parent_sample": 6,
+          "source_box": [
+            137,
+            1697,
+            210,
+            1757
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "ellipse_normalized": [
+            135,
+            910,
+            26,
+            14
+          ],
+          "opaque_pixels": 1084,
+          "transparent_pixels": 3115
+        },
+        {
+          "id": "06-label-06",
+          "label": "Bottom root 2",
+          "parent_png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "parent_sample": 6,
+          "source_box": [
+            226,
+            1697,
+            305,
+            1753
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "ellipse_normalized": [
+            207,
+            909,
+            28,
+            13
+          ],
+          "opaque_pixels": 1263,
+          "transparent_pixels": 2954
+        },
+        {
+          "id": "06-label-07",
+          "label": "Bottom root 3",
+          "parent_png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "parent_sample": 6,
+          "source_box": [
+            318,
+            1723,
+            394,
+            1772
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "ellipse_normalized": [
+            278,
+            921,
+            27,
+            11
+          ],
+          "opaque_pixels": 1113,
+          "transparent_pixels": 2483
+        },
+        {
+          "id": "06-label-08",
+          "label": "Bottom root 4",
+          "parent_png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "parent_sample": 6,
+          "source_box": [
+            448,
+            1731,
+            526,
+            1776
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "ellipse_normalized": [
+            380,
+            924,
+            28,
+            10
+          ],
+          "opaque_pixels": 978,
+          "transparent_pixels": 2397
+        },
+        {
+          "id": "06-label-09",
+          "label": "Bottom root 5",
+          "parent_png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "parent_sample": 6,
+          "source_box": [
+            550,
+            1725,
+            629,
+            1774
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "ellipse_normalized": [
+            460,
+            922,
+            28,
+            11
+          ],
+          "opaque_pixels": 1260,
+          "transparent_pixels": 2465
+        },
+        {
+          "id": "06-label-10",
+          "label": "Bottom root 6",
+          "parent_png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "parent_sample": 6,
+          "source_box": [
+            643,
+            1731,
+            720,
+            1776
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "ellipse_normalized": [
+            532,
+            924,
+            27,
+            10
+          ],
+          "opaque_pixels": 768,
+          "transparent_pixels": 2622
+        },
+        {
+          "id": "06-label-11",
+          "label": "Bottom root 7",
+          "parent_png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "parent_sample": 6,
+          "source_box": [
+            738,
+            1725,
+            817,
+            1774
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "ellipse_normalized": [
+            607,
+            922,
+            28,
+            11
+          ],
+          "opaque_pixels": 1114,
+          "transparent_pixels": 2644
+        },
+        {
+          "id": "06-label-12",
+          "label": "Bottom root 8",
+          "parent_png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "parent_sample": 6,
+          "source_box": [
+            851,
+            1716,
+            929,
+            1768
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "ellipse_normalized": [
+            695,
+            918,
+            28,
+            12
+          ],
+          "opaque_pixels": 1298,
+          "transparent_pixels": 2573
+        },
+        {
+          "id": "06-label-13",
+          "label": "Bottom root 9",
+          "parent_png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "parent_sample": 6,
+          "source_box": [
+            952,
+            1723,
+            1028,
+            1772
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "ellipse_normalized": [
+            773,
+            921,
+            27,
+            11
+          ],
+          "opaque_pixels": 1028,
+          "transparent_pixels": 2492
+        },
+        {
+          "id": "06-label-14",
+          "label": "Bottom root 10",
+          "parent_png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "parent_sample": 6,
+          "source_box": [
+            1058,
+            1702,
+            1132,
+            1770
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "ellipse_normalized": [
+            855,
+            915,
+            26,
+            16
+          ],
+          "opaque_pixels": 1373,
+          "transparent_pixels": 3341
+        },
+        {
+          "id": "06-label-15",
+          "label": "Right root 1",
+          "parent_png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "parent_sample": 6,
+          "source_box": [
+            1072,
+            1357,
+            1128,
+            1436
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "ellipse_normalized": [
+            859,
+            736,
+            19,
+            19
+          ],
+          "opaque_pixels": 1200,
+          "transparent_pixels": 2901
+        },
+        {
+          "id": "06-label-16",
+          "label": "Right root 2",
+          "parent_png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "parent_sample": 6,
+          "source_box": [
+            1121,
+            1433,
+            1174,
+            1516
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "ellipse_normalized": [
+            896,
+            777,
+            18,
+            20
+          ],
+          "opaque_pixels": 1637,
+          "transparent_pixels": 2556
+        },
+        {
+          "id": "06-label-17",
+          "label": "Right root 3",
+          "parent_png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "parent_sample": 6,
+          "source_box": [
+            1129,
+            1520,
+            1182,
+            1603
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "ellipse_normalized": [
+            902,
+            823,
+            18,
+            20
+          ],
+          "opaque_pixels": 1119,
+          "transparent_pixels": 2991
+        },
+        {
+          "id": "06-label-18",
+          "label": "Right root 4",
+          "parent_png": "original-tree-of-knowledge--06-inscribed-root-labels.png",
+          "parent_sample": 6,
+          "source_box": [
+            1125,
+            1617,
+            1178,
+            1700
+          ],
+          "method": "Curved tree inscription isolated inside its ribbon/oval; original letter angles and colors retained",
+          "ellipse_normalized": [
+            899,
+            874,
+            18,
+            20
+          ],
+          "opaque_pixels": 1525,
+          "transparent_pixels": 2563
+        },
+        {
+          "id": "07",
+          "label": "Bottom print mark",
+          "parent_png": "original-tree-of-knowledge--07-bottom-print-mark.png",
+          "parent_sample": 7,
+          "source_box": [
+            1039,
+            1817,
+            1124,
+            1859
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 687,
+          "transparent_pixels": 2513
+        }
+      ]
+    },
+    {
+      "source_id": "chintz-pattern-1600",
+      "reference": "references/chintz-pattern-1600.jpg",
+      "reference_sha256": "9f5ec07971f5002b219d56f8c364ffa2e3f9201d4b61950a0f39207aece11ad4",
+      "grouped_svg": "samples/chintz-pattern-1600.svg",
+      "transparent_svg": "non-background-samples/chintz-pattern-1600.svg",
+      "original_samples": [
+        {
+          "png": "samples/original-pngs/chintz-pattern-1600--01-bottom-title-and-imprint.png",
+          "sha256": "c1ee44490dc594c2e67093186365c67c76390a1c939489b86832e33ca9c7f4c5"
+        },
+        {
+          "png": "samples/original-pngs/chintz-pattern-1600--02-plate-number.png",
+          "sha256": "bfa514f65855366f7955662e0696ff3e167132f29a6e0d2ce143ec77a711feea"
+        }
+      ],
+      "samples": [
+        {
+          "id": "01",
+          "label": "Bottom title and imprint",
+          "parent_png": "chintz-pattern-1600--01-bottom-title-and-imprint.png",
+          "parent_sample": 1,
+          "source_box": [
+            44,
+            1493,
+            1035,
+            1586
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 4178,
+          "transparent_pixels": 85978
+        },
+        {
+          "id": "02",
+          "label": "Plate number",
+          "parent_png": "chintz-pattern-1600--02-plate-number.png",
+          "parent_sample": 2,
+          "source_box": [
+            948,
+            6,
+            1045,
+            42
+          ],
+          "method": "Original-color lettering mask; paper and surrounding ornament removed",
+          "opaque_pixels": 210,
+          "transparent_pixels": 3167
+        }
+      ]
+    }
+  ]
+}

@@ -1,9 +1,11 @@
 # Downloaded fonts
 
-Reference artwork and typography crops are also kept here: `references/` contains
-the source images, and [`samples/README.md`](samples/README.md) indexes the PNG
-text samples extracted from the picture library. These samples retain their
-original backgrounds and are images for visual study, rather than font files.
+Reference artwork and typography studies are also kept here: `references/`
+contains the source images, [`samples/`](samples/README.md) contains one grouped
+SVG per reference, and [`non-background-samples/`](non-background-samples/README.md)
+contains matching sheets of isolated lettering. The 32 original PNG crops are
+archived unchanged in [`samples/original-pngs/`](samples/original-pngs/README.md).
+These are raster typography studies embedded in SVGs, rather than font files.
 
 The nine font files from `/home/grace-rose/Fonts/` have been extracted for use
 in this project. Original archives are preserved in that folder.
