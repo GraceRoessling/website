@@ -1,0 +1,262 @@
+{
+  "style": "Level 3 Solid",
+  "retained": 25,
+  "removed": 9,
+  "files": [
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-c-fine-vines-vectorized-5mb.svg",
+      "action": "solidify",
+      "before_sha256": "b27cd6b977c9ebb80a380d9cde32688ac0b3c6d7ad912aff3bedc52bb4eb1d1d",
+      "before_bytes": 3717230,
+      "after_bytes": 141416,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-c-fine-vines-vectorized-crisp-1-light.svg",
+      "action": "remove",
+      "before_sha256": "cb951d943a476b5136d056d1bae3996c5f2059b5628a731fb00c20b0b0d32919",
+      "before_bytes": 267134
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-c-fine-vines-vectorized-crisp-2-strong.svg",
+      "action": "remove",
+      "before_sha256": "234ff6c81bc5965ae3f1f8a92175bf745d72e960d48c6a4a48ef0f99850b0054",
+      "before_bytes": 172281
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-c-fine-vines-vectorized-crisp-3-solid.svg",
+      "action": "already-solid",
+      "before_sha256": "cefdf522e1e847bfc1796bd1318f735f6d2c4df04679e91a8711d6c4179b9e70",
+      "before_bytes": 124856,
+      "after_bytes": 124856,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-c-fine-vines-vectorized-optimized.svg",
+      "action": "solidify",
+      "before_sha256": "09d38ebc5fe2dd114937c77d177d394beeaaea234fd7a68a1ece35f5db1ec62b",
+      "before_bytes": 4225714,
+      "after_bytes": 141416,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-c-fine-vines-vectorized-recommended.svg",
+      "action": "solidify",
+      "before_sha256": "3ed9c68e14e1f6840590c2c40eeb19a08e238cfd2cab6b30d544c3328f3b0f69",
+      "before_bytes": 267136,
+      "after_bytes": 124856,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-c-fine-vines-vectorized.svg",
+      "action": "remove",
+      "before_sha256": "5314fc5d370508d64b45d2a77e17a6b50d709e1617801d8ce3dd56ab8397734d",
+      "before_bytes": 43421760
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-c-fine-vines.svg",
+      "action": "solidify",
+      "before_sha256": "b4773d3ac4b5aba368ca2023bae0f0077d1cde6bc04a07b65ee7453fef085f05",
+      "before_bytes": 1884440,
+      "after_bytes": 141321,
+      "images_traced": 3
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-e-fine-vines-vectorized-5mb.svg",
+      "action": "solidify",
+      "before_sha256": "61d39bdf4518e55384ea9951c80d4673ece3784552dc118d75293a67835e2067",
+      "before_bytes": 4951093,
+      "after_bytes": 203258,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-e-fine-vines-vectorized-crisp-1-light.svg",
+      "action": "remove",
+      "before_sha256": "9605ca4d4a56e8cfa216cdf510de60b50b2f0c71a1d0f95eeed810157a088119",
+      "before_bytes": 532646
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-e-fine-vines-vectorized-crisp-2-strong.svg",
+      "action": "remove",
+      "before_sha256": "2e8bd8419843b4fd0e923889ef4cc6c4a13237dc6d00c33de5b7739c0bcf6dfa",
+      "before_bytes": 267661
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-e-fine-vines-vectorized-crisp-3-solid.svg",
+      "action": "already-solid",
+      "before_sha256": "73fcb4e68e0ac34b301659873ce85ba1197e147606a75ef9092d94f1ca989b07",
+      "before_bytes": 165160,
+      "after_bytes": 165160,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-e-fine-vines-vectorized-optimized.svg",
+      "action": "solidify",
+      "before_sha256": "27a60b8d3c3858f5b8279cdcedbf06dec97fadb343aa4850e4bc562219f18752",
+      "before_bytes": 7143712,
+      "after_bytes": 203258,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-e-fine-vines-vectorized-recommended.svg",
+      "action": "solidify",
+      "before_sha256": "994af842fc046d721c2a6a7365558d82e6225b2531bf2160ec0a77e7b7bf046f",
+      "before_bytes": 703029,
+      "after_bytes": 165160,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-e-fine-vines-vectorized.svg",
+      "action": "remove",
+      "before_sha256": "3e6b139465e10efd1201bc864d89dc388610a71b681a3de3504b7bcda0b6d93c",
+      "before_bytes": 65994498
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-e-fine-vines.svg",
+      "action": "solidify",
+      "before_sha256": "f7a35507fc655cd3c442be75ff3e1d720b579719457688af5a948cb43cb92694",
+      "before_bytes": 2027908,
+      "after_bytes": 203130,
+      "images_traced": 3
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-e-fine-both-vectorized-5mb.svg",
+      "action": "solidify",
+      "before_sha256": "04849051e8e0c9643a8827e924e4f16370283c04874c91b5bb69ae5b23be0a1c",
+      "before_bytes": 4949496,
+      "after_bytes": 197370,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-e-fine-both-vectorized-crisp-1-light.svg",
+      "action": "remove",
+      "before_sha256": "aaacf41bd39698c0731cebf7069e97170055f1ff1c7300091344ab6ce1606535",
+      "before_bytes": 510572
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-e-fine-both-vectorized-crisp-2-strong.svg",
+      "action": "remove",
+      "before_sha256": "20327621c5a2704fb06ff916394788cc312e03812ff2c534b0d28031bb21a85e",
+      "before_bytes": 258686
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-e-fine-both-vectorized-crisp-3-solid.svg",
+      "action": "already-solid",
+      "before_sha256": "9770827e95a3c271f1a874f978472d197593ca20f83804489e4acd55c42769a2",
+      "before_bytes": 160809,
+      "after_bytes": 160809,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-e-fine-both-vectorized-optimized.svg",
+      "action": "solidify",
+      "before_sha256": "cd0539c59bcc8a86b936a8d9f7e086e5cd70898447cb1c032d99a84cce03871a",
+      "before_bytes": 7109433,
+      "after_bytes": 197148,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-e-fine-both-vectorized-recommended.svg",
+      "action": "solidify",
+      "before_sha256": "abb67d101de1e67b5baf766d5936c2db32ad350c9178217682609260bc5b3215",
+      "before_bytes": 727620,
+      "after_bytes": 160809,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-e-fine-both-vectorized.svg",
+      "action": "remove",
+      "before_sha256": "0fbf2ebd727a08ff9da0bb0dc1466eeea11e5caf8eaf4a4c40622e942dbc96d2",
+      "before_bytes": 64977331
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-e-fine-both.svg",
+      "action": "solidify",
+      "before_sha256": "557f09c9759ec5f7f9c138d57b9263c39cc6aef5a542f68e2eba21452332933d",
+      "before_bytes": 2044419,
+      "after_bytes": 197020,
+      "images_traced": 3
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/b4-c-fine-vines-balanced-01.svg",
+      "action": "already-solid",
+      "before_sha256": "aae54c58ec4a0d3110fb4154f4e4f2ceca909e96ce7457be79bb04486224421d",
+      "before_bytes": 124385,
+      "after_bytes": 124385,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/b4-c-fine-vines-balanced-03.svg",
+      "action": "solidify",
+      "before_sha256": "5425339b41e163462d232c5638556fe5c46b32a600b6866954149018fe8a4501",
+      "before_bytes": 218264,
+      "after_bytes": 124385,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/b4-c-fine-vines-balanced-08.svg",
+      "action": "solidify",
+      "before_sha256": "b3e4cea20a16d2efa0f275b363f161a7005a8902c15792e77794263796df3881",
+      "before_bytes": 462405,
+      "after_bytes": 125404,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/c2-e-fine-vines-balanced-01.svg",
+      "action": "already-solid",
+      "before_sha256": "c2df7c1f839e7f18fcb5890c0942b8c38c83390012d6d5d87c0a180686e672d6",
+      "before_bytes": 164689,
+      "after_bytes": 164689,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/c2-e-fine-vines-centered-06.svg",
+      "action": "solidify",
+      "before_sha256": "e4a5053bd987de3b71c3a0ca34bb4bda58dc827cad6a414897291ed7c0d89992",
+      "before_bytes": 592107,
+      "after_bytes": 165160,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/c2-e-fine-vines-centered-11.svg",
+      "action": "solidify",
+      "before_sha256": "d1a261d44842981dde8448abedbc5d949c05120746f19f08a39d4fde3b7923fb",
+      "before_bytes": 875601,
+      "after_bytes": 165160,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/c3-e-fine-both-balanced-01.svg",
+      "action": "already-solid",
+      "before_sha256": "63c440487b0c0799250bb71f77ad4069ab0c08eee58fb536a2c7a30a78baaf8f",
+      "before_bytes": 160338,
+      "after_bytes": 160338,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/c3-e-fine-both-centered-06.svg",
+      "action": "solidify",
+      "before_sha256": "6507a2c4deeb1517df2952caadeaef4fdd0c3f305a83a6b9e095913dccc16d3b",
+      "before_bytes": 625906,
+      "after_bytes": 160809,
+      "images_traced": 0
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/c3-e-fine-both-centered-11.svg",
+      "action": "solidify",
+      "before_sha256": "4d7e150f6dc96378312ec1d242eef002e1e9bcecef52d313e410aa82724e0d62",
+      "before_bytes": 887538,
+      "after_bytes": 160809,
+      "images_traced": 0
+    },
+    {
+      "path": "ex_libris_gratia_v1.svg",
+      "action": "solidify",
+      "before_sha256": "309c000eab5b1103d94df764f4c67a46ace56a62d50a1bce8e77846de5f292b0",
+      "before_bytes": 1539095,
+      "after_bytes": 52572,
+      "images_traced": 1
+    }
+  ],
+  "status": "Historical solid-conversion audit; old paths were subsequently renamed or deduplicated. See file-renaming-map.json for current paths."
+}

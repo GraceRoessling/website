@@ -1,0 +1,165 @@
+{
+  "status": "Current SVG names after deduplication",
+  "original_svg_count": 25,
+  "remaining_svg_count": 15,
+  "exact_duplicate_copies_removed": 10,
+  "old_to_current": {
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-c-fine-vines-vectorized-5mb.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/b4-peacock-scroll-corners-original-contours-white-paper-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-c-fine-vines-vectorized-crisp-3-solid.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-peacock-scroll-corners-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-c-fine-vines-vectorized-optimized.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/b4-peacock-scroll-corners-original-contours-white-paper-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-c-fine-vines-vectorized-recommended.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-peacock-scroll-corners-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-c-fine-vines.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/b4-peacock-scroll-corners-original-contours-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-e-fine-vines-vectorized-5mb.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/c2-flowering-vine-corners-original-contours-white-paper-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-e-fine-vines-vectorized-crisp-3-solid.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-flowering-vine-corners-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-e-fine-vines-vectorized-optimized.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/c2-flowering-vine-corners-original-contours-white-paper-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-e-fine-vines-vectorized-recommended.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-flowering-vine-corners-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-e-fine-vines.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/c2-flowering-vine-corners-original-contours-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-e-fine-both-vectorized-5mb.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/c3-leafy-vine-corners-alternate-frame-white-paper-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-e-fine-both-vectorized-crisp-3-solid.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-leafy-vine-corners-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-e-fine-both-vectorized-optimized.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/c3-leafy-vine-corners-original-contours-white-paper-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-e-fine-both-vectorized-recommended.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-leafy-vine-corners-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-e-fine-both.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/c3-leafy-vine-corners-original-contours-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/b4-c-fine-vines-balanced-01.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/b4-peacock-scroll-corners-fine-frame-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/b4-c-fine-vines-balanced-03.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/b4-peacock-scroll-corners-fine-frame-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/b4-c-fine-vines-balanced-08.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/b4-peacock-scroll-corners-medium-frame-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/c2-e-fine-vines-balanced-01.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/c2-flowering-vine-corners-fine-frame-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/c2-e-fine-vines-centered-06.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-flowering-vine-corners-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/c2-e-fine-vines-centered-11.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-flowering-vine-corners-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/c3-e-fine-both-balanced-01.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/c3-leafy-vine-corners-fine-frame-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/c3-e-fine-both-centered-06.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-leafy-vine-corners-solid.svg",
+    "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/c3-e-fine-both-centered-11.svg": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-leafy-vine-corners-solid.svg",
+    "ex_libris_gratia_v1.svg": "ex-libris-frame-and-lettering-solid.svg"
+  },
+  "files": [
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-peacock-scroll-corners-solid.svg",
+      "sha256": "cefdf522e1e847bfc1796bd1318f735f6d2c4df04679e91a8711d6c4179b9e70",
+      "bytes": 124856,
+      "previous_names": [
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-c-fine-vines-vectorized-crisp-3-solid.svg",
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-c-fine-vines-vectorized-recommended.svg"
+      ]
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-flowering-vine-corners-solid.svg",
+      "sha256": "73fcb4e68e0ac34b301659873ce85ba1197e147606a75ef9092d94f1ca989b07",
+      "bytes": 165160,
+      "previous_names": [
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-e-fine-vines-vectorized-crisp-3-solid.svg",
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-e-fine-vines-vectorized-recommended.svg",
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/c2-e-fine-vines-centered-06.svg",
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/c2-e-fine-vines-centered-11.svg"
+      ]
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-leafy-vine-corners-solid.svg",
+      "sha256": "9770827e95a3c271f1a874f978472d197593ca20f83804489e4acd55c42769a2",
+      "bytes": 160809,
+      "previous_names": [
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-e-fine-both-vectorized-crisp-3-solid.svg",
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-e-fine-both-vectorized-recommended.svg",
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/c3-e-fine-both-centered-06.svg",
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/c3-e-fine-both-centered-11.svg"
+      ]
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/b4-peacock-scroll-corners-original-contours-solid.svg",
+      "sha256": "53cd820a0e129415874de0c2bf66355e1248ec16b9c347e4c8a98d121673fc96",
+      "bytes": 141321,
+      "previous_names": [
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-c-fine-vines.svg"
+      ]
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/b4-peacock-scroll-corners-original-contours-white-paper-solid.svg",
+      "sha256": "f2c2e2f25d8fe5442e57522d078df707cf76200317ba0b0b36d48a33ad16fb0d",
+      "bytes": 141416,
+      "previous_names": [
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-c-fine-vines-vectorized-5mb.svg",
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/b4-c-fine-vines-vectorized-optimized.svg"
+      ]
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/c2-flowering-vine-corners-original-contours-solid.svg",
+      "sha256": "5d7683bbb76a9b52fcbeaab2ada3323cf50a2f10e8706aff24cc30f1b4494719",
+      "bytes": 203130,
+      "previous_names": [
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-e-fine-vines.svg"
+      ]
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/c2-flowering-vine-corners-original-contours-white-paper-solid.svg",
+      "sha256": "a2228d61ad1faf4e58def9a1167437aaf59a162098a43732b3845389824b96a8",
+      "bytes": 203258,
+      "previous_names": [
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-e-fine-vines-vectorized-5mb.svg",
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c2-e-fine-vines-vectorized-optimized.svg"
+      ]
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/c3-leafy-vine-corners-original-contours-solid.svg",
+      "sha256": "0564ccf53d5ba8333037c27687d018ea38060e9f6c2dadbdb7ed535b349022ae",
+      "bytes": 197020,
+      "previous_names": [
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-e-fine-both.svg"
+      ]
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/c3-leafy-vine-corners-original-contours-white-paper-solid.svg",
+      "sha256": "df3830125d3a2f820799e109ec975a715c0df2d5dfcee8e6f105c91566708949",
+      "bytes": 197148,
+      "previous_names": [
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-e-fine-both-vectorized-optimized.svg"
+      ]
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/c3-leafy-vine-corners-alternate-frame-white-paper-solid.svg",
+      "sha256": "e9129752be686b8a783d0a1d8fa6e3f71705c9eceb8aeae6d7f5ca580bfa27b3",
+      "bytes": 197370,
+      "previous_names": [
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/c3-e-fine-both-vectorized-5mb.svg"
+      ]
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/b4-peacock-scroll-corners-fine-frame-solid.svg",
+      "sha256": "aae54c58ec4a0d3110fb4154f4e4f2ceca909e96ce7457be79bb04486224421d",
+      "bytes": 124385,
+      "previous_names": [
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/b4-c-fine-vines-balanced-01.svg",
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/b4-c-fine-vines-balanced-03.svg"
+      ]
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/b4-peacock-scroll-corners-medium-frame-solid.svg",
+      "sha256": "11f09e7696e1b09186b1f3b4926d27e753247e77504bf92cc08cec268ecd6af5",
+      "bytes": 125404,
+      "previous_names": [
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/b4-c-fine-vines-balanced-08.svg"
+      ]
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/c2-flowering-vine-corners-fine-frame-solid.svg",
+      "sha256": "c2df7c1f839e7f18fcb5890c0942b8c38c83390012d6d5d87c0a180686e672d6",
+      "bytes": 164689,
+      "previous_names": [
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/c2-e-fine-vines-balanced-01.svg"
+      ]
+    },
+    {
+      "path": "Ex_Libris_Peacock_Inverse_Refinement_SVGs/alternatives/c3-leafy-vine-corners-fine-frame-solid.svg",
+      "sha256": "63c440487b0c0799250bb71f77ad4069ab0c08eee58fb536a2c7a30a78baaf8f",
+      "bytes": 160338,
+      "previous_names": [
+        "Ex_Libris_Peacock_Inverse_Refinement_SVGs/optimization-benchmark/candidates/c3-e-fine-both-balanced-01.svg"
+      ]
+    },
+    {
+      "path": "ex-libris-frame-and-lettering-solid.svg",
+      "sha256": "e7b02aa08c7298a552305d2c8df8947ab501cd16b3dcda23c7bfae68b87d362d",
+      "bytes": 52572,
+      "previous_names": [
+        "ex_libris_gratia_v1.svg"
+      ]
+    }
+  ]
+}
